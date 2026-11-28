@@ -1,0 +1,20 @@
+                                                           
+  JOBS / FORM                                              
+  ───────────────────                                      
+                                                           
+  > Repository: /workspace/repo                            
+    Name: daily                                            
+    Prompt file: prompt.md                                 
+    Trigger: daily 07:00                                   
+    Engine: codex                                          
+    Capabilities: read-repo                                
+    Mode: local-only                                       
+    Timezone: America/Vancouver                            
+  Triggers: hourly | daily HH:MM | weekly DAY HH:MM        
+  DAY: sun mon tue wed thu fri sat                         
+  event:<name>: loop.accepted, loop.ready, loop.pr_ready,  
+  pr.merged, session.idle, chat.message                    
+  Capabilities: read-repo, write-worktree, network, full   
+  Timezone and mode apply to all jobs in this repository.  
+  tab fields · ctrl-u clear · enter review · esc cancel    
+                                                           
