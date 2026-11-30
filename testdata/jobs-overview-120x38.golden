@@ -1,0 +1,38 @@
+                                                                                                                        
+  ☎ jobs · 1 running · next: briefing Sun 07:00 JST (in 4h 0m) · 4 need attention · watcher up                          
+  1 Jobs   2 Schedule   3 Runs                                                                                          
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  
+    JOB         WHEN      NEXT        LAST RUNS           ╭──────────────────────────────────────────────────────────╮  
+                                                          │ briefing  partyline · daily 07:00 · Asia/Tokyo           │  
+  ╭────────────────────────────────────────────────────╮  │                                                          │  
+  │ ● briefing  daily 07:…running 15:…▪                │  │ Repository updates                                       │  
+  │   partyline                                        │  │                                                          │  
+  ╰────────────────────────────────────────────────────╯  │  codex · default model   sandboxed   network   → slack   │  
+    ▲ checks    daily 07:…in 4h 0m    ▪                   │  memory on   30m limit                                   │  
+      partyline                                           │                                                          │  
+                                                          │                                                          │  
+    ‖ weekly    daily 07:…paused      ▪                   │ ╭──────────────────────────────────────────────────────╮ │  
+      partyline                                           │ │ ● RUNNING  run-live                                  │ │  
+                                                          │ │ manual · Sun 02:45 JST                               │ │  
+  ╭────────────────────────────────────────────────────╮  │ │ time used [━━━━━━━━━━──────────] 15:00 / 30m         │ │  
+  │ NEEDS ATTENTION                                    │  │ │ ✓ worktree › ● engine › validate › memory › deliver  │ │  
+  │ ▲ checks · delivery uncertain · N resend           │  │ │ Activity 1                                           │ │  
+  │ ▲ checks · Codex login changed during the run ·    │  │ │ Activity 2                                           │ │  
+  │ codex login                                        │  │ │ Activity 3                                           │ │  
+  │ ▲ checks · definition changed since approval · a   │  │ │ Activity 4                                           │ │  
+  │ review and approve                                 │  │ │ last activity 1s ago                                 │ │  
+  │ ▲ checks · last run failed · enter open            │  │ │ enter live view · s stop                             │ │  
+  ╰────────────────────────────────────────────────────╯  │ ╰──────────────────────────────────────────────────────╯ │  
+                                                          │                                                          │  
+  ╭────────────────────────────────────────────────────╮  │ NEXT RUNS          LAST SUCCESS       APPROVAL           │  
+  │ TODAY                                              │  │ Sun 07:00 JST      never run          approved here      │  
+  │ 15:00 weekly · missed                              │  │ Mon 07:00 JST                         e4c814dd           │  
+  │ 16:00 checks · failed · caught up 17:00            │  │ Tue 07:00 JST                                            │  
+  │ 17:45 briefing · running                           │  │                                                          │  
+  ╰────────────────────────────────────────────────────╯  │ enter history, briefing & memory · r run now             │  
+                                                          ╰──────────────────────────────────────────────────────────╯  
+                                                                                                                        
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  
+  enter open · r run · p pause · e edit · n new · s stop · a approve · A accept · N resend · D delete                   
+  ↑↓ select · pgup/pgdown scroll · 1/2/3 tabs · esc back · q close                                                      
+                                                                                                                        

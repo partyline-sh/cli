@@ -1,0 +1,38 @@
+                                                                                                                        
+  partyline / Loops                                                                                watcher not running  
+                                                                                                                        
+  Loops   Contractors                                                                                 all repositories  
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  
+  ╭───────────────────────────────────╮  ╭───────────────────────────────────╮  ╭────────────────────────────────────╮  
+  │ NEEDS YOU                         │  │ QUEUED                            │  │ FINISHED                           │  
+  │ 1                                 │  │ 1                                 │  │ 1                                  │  
+  ╰───────────────────────────────────╯  ╰───────────────────────────────────╯  ╰────────────────────────────────────╯  
+                                                                                                                        
+  Needs you 1            Planned 1              In progress 1          In review 1            Done 1                    
+                                                                                                                        
+  ╭────────────────────╮ ╭────────────────────╮ ╭────────────────────╮ ╭────────────────────╮ ╭────────────────────╮    
+  │ [  ◆  ] a1b2c3     │ │ [  ·  ] -0         │ │ [▁▄█▄▁] 0a0b0c     │ │ [▁▄█▄▁] d4e5f6     │ │ [  ✓  ] f70a83     │    
+  │ Batch of 15 steps  │ │ chat as a popup,   │ │ Approve with Touch │ │ the watcher        │ │ the Loops tab      │    
+  │                    │ │ with pin-as-tab    │ │ ID on a Mac        │ │                    │ │                    │    
+  │                    │ │                    │ │                    │ │                    │ │                    │    
+  │  NEEDS YOU         │ │  QUEUED            │ │  WORKING           │ │  WORKING           │ │  LOOP COMPLETE     │    
+  │ approve · waiting… │ │ step 4 of 15 · not │ │ ●●○○○○ 2 P1 ··     │ │ 2/3 done · checks… │ │ round 0            │    
+  │ partyline          │ │ started            │ │ secfix             │ │ partyline          │ │ PR #1441 · CI pass │    
+  ╰────────────────────╯ ╰────────────────────╯ ╰────────────────────╯ ╰────────────────────╯ ╰────────────────────╯    
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  
+  ←→ columns · ↑↓ loops · enter open · e edit · tab contractors · r repo · s stop · d delete · , settings · esc back    
+                                                                                                                        
