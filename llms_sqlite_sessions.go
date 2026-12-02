@@ -1,0 +1,150 @@
+package main
+
+import (
+	"context"
+	"database/sql"
+	"encoding/json"
+	"net/url"
+	"os"
+	"path/filepath"
+	"strings"
+	"time"
+
+	_ "modernc.org/sqlite"
+)
+
+// opencode and goose keep every session in one SQLite database each, not a file per session, so
+// the session manager reads them with a short read-only query. A schema we do not recognise, a
+// locked database or a missing table yields no sessions rather than an error: the list must open
+// whatever one engine's store looks like this week. Neither store has a per-session file, so
+// these sessions cannot be moved to the trash (sessionFiles returns false), the same as llm's.
+
+// sqliteReadOnly opens path for reading without creating it or taking a write lock.
+func sqliteReadOnly(path string) (*sql.DB, error) {
+	if _, err := os.Stat(path); err != nil {
+		return nil, err
+	}
+	u := url.URL{Scheme: "file", Path: path, RawQuery: "mode=ro&_pragma=busy_timeout(300)"}
+	return sql.Open("sqlite", u.String())
+}
+
+func sqliteQuery(path, query string, scan func(*sql.Rows) error) {
+	db, err := sqliteReadOnly(path)
+	if err != nil {
+		return
+	}
+	defer db.Close()
+	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
+	defer cancel()
+	rows, err := db.QueryContext(ctx, query)
+	if err != nil {
+		return
+	}
+	defer rows.Close()
+	for rows.Next() {
+		if scan(rows) != nil {
+			return
+		}
+	}
+}
+
+func opencodeDB(home string) string {
+	return filepath.Join(home, ".local", "share", "opencode", "opencode.db")
+}
+
+// opencodeSessions lists top-level opencode sessions (subagent sessions have a parent and are
+// part of their parent's conversation; archived ones are hidden as opencode hides them). A title
+// opencode never set ("New session - <time>") falls back to the first thing the person typed.
+func opencodeSessions(home string) []aiSession {
+	path := opencodeDB(home)
+	var out []aiSession
+	sqliteQuery(path, `
+		SELECT s.id, s.directory, s.title, s.time_updated,
+		  COALESCE((SELECT json_extract(p.data, '$.text') FROM part p JOIN message m ON m.id = p.message_id
+		    WHERE p.session_id = s.id AND json_extract(m.data, '$.role') = 'user'
+		      AND json_extract(p.data, '$.type') = 'text'
+		    ORDER BY p.time_created, p.id LIMIT 1), '')
+		FROM session s
+		WHERE s.parent_id IS NULL AND s.time_archived IS NULL
+		ORDER BY s.time_updated DESC LIMIT 500`, func(r *sql.Rows) error {
+		var id, dir, title, first string
+		var updated int64
+		if err := r.Scan(&id, &dir, &title, &updated, &first); err != nil {
+			return err
+		}
+		if strings.HasPrefix(title, "New session - ") || strings.TrimSpace(title) == "" {
+			title = first
+		}
+		out = append(out, aiSession{
+			Tool: "opencode", ID: id, Cwd: dir, Title: cleanTitle(title), LastActive: time.UnixMilli(updated),
+			storePath: path, resumeDir: dir, resumeArgv: []string{"opencode", "--session", id},
+		})
+		return nil
+	})
+	return out
+}
+
+func gooseDB(home string) string {
+	return filepath.Join(home, ".local", "share", "goose", "sessions", "sessions.db")
+}
+
+// gooseSessions lists goose's interactive sessions (session_type 'user'; scheduled and sub-agent
+// runs are not conversations a person resumes). The title is the name the person set, then
+// goose's own description, then the first user message.
+func gooseSessions(home string) []aiSession {
+	path := gooseDB(home)
+	var out []aiSession
+	sqliteQuery(path, `
+		SELECT s.id, s.working_dir, s.name, s.user_set_name, s.description, CAST(s.updated_at AS TEXT),
+		  COALESCE((SELECT m.content_json FROM messages m WHERE m.session_id = s.id AND m.role = 'user'
+		    ORDER BY m.created_timestamp, m.id LIMIT 1), '')
+		FROM sessions s
+		WHERE s.session_type = 'user'
+		ORDER BY s.updated_at DESC LIMIT 500`, func(r *sql.Rows) error {
+		var id, dir, name, desc, updated, first string
+		var userNamed sql.NullBool
+		if err := r.Scan(&id, &dir, &name, &userNamed, &desc, &updated, &first); err != nil {
+			return err
+		}
+		title := desc
+		if userNamed.Bool && strings.TrimSpace(name) != "" {
+			title = name
+		}
+		if strings.TrimSpace(title) == "" {
+			title = gooseFirstText(first)
+		}
+		out = append(out, aiSession{
+			Tool: "goose", ID: id, Cwd: dir, Title: cleanTitle(title), LastActive: gooseTime(updated),
+			storePath: path, resumeDir: dir, resumeArgv: []string{"goose", "session", "--resume", "--session-id", id},
+		})
+		return nil
+	})
+	return out
+}
+
+// gooseFirstText pulls the text out of a goose message's content list.
+func gooseFirstText(contentJSON string) string {
+	var parts []struct {
+		Type string `json:"type"`
+		Text string `json:"text"`
+	}
+	if json.Unmarshal([]byte(contentJSON), &parts) != nil {
+		return ""
+	}
+	for _, p := range parts {
+		if p.Type == "text" && strings.TrimSpace(p.Text) != "" {
+			return p.Text
+		}
+	}
+	return ""
+}
+
+// goose stores SQLite CURRENT_TIMESTAMP (UTC, "2006-01-02 15:04:05") or RFC 3339.
+func gooseTime(s string) time.Time {
+	for _, layout := range []string{"2006-01-02 15:04:05", time.RFC3339Nano, "2006-01-02T15:04:05"} {
+		if t, err := time.ParseInLocation(layout, strings.TrimSpace(s), time.UTC); err == nil {
+			return t
+		}
+	}
+	return time.Time{}
+}
