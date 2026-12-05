@@ -1,0 +1,38 @@
+                                                                                                                       
+  ☎ jobs  1 Jobs   2 Schedule   3 Runs                                                                                 
+  Times in each job's timezone · differs from Mac (UTC)                                                                
+  Schedule · Nov 28 – Dec 04                                                                                           
+  ✓ success · ✗ failed · missed · paused/skipped · * today                                                             
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────     
+  │JOB / ZONE         │*Sat 28     │Sun 29      │Mon 30      │Tue 01      │Wed 02      │Thu 03      │Fri 04      │     
+  │>briefing          │>▪ 09:00    │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │     
+  │MST                │            │            │            │            │            │            │            │     
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────     
+  │checks             │            │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │▫ 07:00     │     
+  │MST                │            │            │            │            │            │            │            │     
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────     
+  │weekly             │missed      │            │            │            │            │            │            │     
+  │MST · paused       │10:00       │            │            │            │            │            │            │     
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────     
+  │events             │on          │            │            │            │            │            │            │     
+  │MST                │session.idl │            │            │            │            │            │            │     
+  │                   │e           │            │            │            │            │            │            │     
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────     
+  CELL · briefing · Nov 28 · 09:00 MST ✓ 1:00                                                                          
+                                                                                                                       
+  ╭───────────────────────────────────╮  ╭───────────────────────────────────╮  ╭───────────────────────────────────╮  
+  │ NEXT UP                           │  │ IF THE MAC IS ASLEEP              │  │ SCHEDULE · briefing               │  
+  │ briefing Sun 07:00 MST            │  │ Approved, unpaused jobs run only  │  │ daily 07:00 · cron 0 7 * * *      │  
+  │ checks Sun 07:00 MST · won't      │  │ the latest slot on wake if less   │  │ Sun Nov 29 07:00 MST              │  
+  │ start: needs re-approval          │  │ than 6 hours late; older slots    │  │ Mon Nov 30 07:00 MST              │  
+  │ weekly Sun 07:00 MST · won't      │  │ are missed. A held lock also      │  │ Tue Dec 01 07:00 MST              │  
+  │ start: paused / skipped           │  │ misses the slot.                  │  ╰───────────────────────────────────╯  
+  ╰───────────────────────────────────╯  ╰───────────────────────────────────╯                                         
+  Changing the schedule needs re-approval.                                                                             
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+  [/] week · t today · arrows cells · tab slot · enter open                                                            
+  e edit · p pause · pgup/pgdown scroll · 1/2/3 tabs · esc back · q close                                              
+                                                                                                                       
