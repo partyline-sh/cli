@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops 
+  ────────────────────────────────────────────────────────────────────────────
+   Board    Contractors 2 
+  RUNNING                                                                     
+  › ⠋ codex · Build exporter · 1m                                             
+    loop abcdef                                                               
+  FINISHED                                                                    
+    ✓ claude · Earlier review · 2d                                            
+    loop abcdef                                                               
+    ✗ codex · Decide findings · 1m                                            
+    loop abcdef                                                               
+    ✓ claude · Review exporter · 30m                                          
+    loop abcdef                                                               
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+                                                                              
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓/jk select   ⏎ full view   tab board
+  S O J L switch screen   esc close
