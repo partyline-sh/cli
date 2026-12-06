@@ -1,0 +1,9 @@
+# Goaltend app definition for the Partyline relay (the Go relay from `ptln relay serve`).
+# See deploy/goaltend-relay/README.md for setup. Other hosts ignore this file.
+services:
+  relay:
+    build: {context: ., dockerfile: deploy/goaltend-relay/Dockerfile}
+    volumes: ["relay-data:/data"]
+    x-goaltend: {role: web, port: 8080, health_path: /health}
+volumes:
+  relay-data: {}
