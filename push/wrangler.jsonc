@@ -1,0 +1,9 @@
+{
+  "name": "ptln-push",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "durable_objects": {"bindings": [{"name": "PUSH", "class_name": "PushStore"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["PushStore"]}],
+  "observability": {"enabled": false, "logs": {"enabled": false, "invocation_logs": false, "persist": false}, "traces": {"enabled": false, "persist": false}},
+  "tail_consumers": []
+}
