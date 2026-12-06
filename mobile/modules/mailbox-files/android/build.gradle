@@ -1,0 +1,9 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+group = 'sh.partyline.mailbox'
+version = '1.0.0'
+android {
+  namespace 'sh.partyline.mailbox'
+  defaultConfig { versionCode 1; versionName '1.0.0' }
+}
