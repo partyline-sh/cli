@@ -1,0 +1,4 @@
+{
+  "format": "Each entry: model (an id, where * stands for any run of characters), then US dollars per million tokens for input, cache_write, cache_read and output, and recorded: the date the prices were read from the vendor's price list. A class left out has no price, and tokens of that class are unpriced.",
+  "prices": []
+}
