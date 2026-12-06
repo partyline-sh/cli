@@ -1,0 +1,24 @@
+                                                                                
+  ☎ jobs · 1 running · next: briefing Sun 07:00 JST (in 4h 0m) · 4 need         
+  attention · watcher up                                                        
+  1 Jobs   2 Schedule   3 Runs                                                  
+  ────────────────────────────────────────────────────────────────────────────  
+    JOB               WHEN          NEXT              LAST RUNS                 
+                                                                                
+  ▎ ● briefing        daily 07:00   running 15:00     ▪                         
+  ▎   partyline                                                                 
+                                                                                
+    ▲ checks          daily 07:00   in 4h 0m          ▪                         
+      partyline                                                                 
+                                                                                
+    ‖ weekly          daily 07:00   paused            ▪                         
+      partyline                                                                 
+                                                                                
+                                                                                
+  ╭──────────────────────────────────────────────────────────────────────────╮  
+  │ briefing                                                                 │  
+                                                                                
+  ────────────────────────────────────────────────────────────────────────────  
+  enter open · r run · p pause · e edit · n new · s stop · a approve · A accept 
+  ↑↓ select · pgup/pgdown scroll · 1/2/3 tabs · esc back · q close              
+                                                                                
