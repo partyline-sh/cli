@@ -1,0 +1,49 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+/* Begin PBXBuildFile section */
+  A00000000000000000000009 /* App.swift in Sources */ = { isa = PBXBuildFile; fileRef = A00000000000000000000008 /* App.swift */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+  A00000000000000000000008 /* App.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXProject section */
+  A00000000000000000000001 = {
+   isa = PBXProject;
+   attributes = {};
+   buildConfigurationList = A00000000000000000000005;
+   compatibilityVersion = "Xcode 14.0";
+   mainGroup = A00000000000000000000002;
+   productRefGroup = A00000000000000000000003;
+   targets = (A00000000000000000000004 /* Partyline */, );
+  };
+/* End PBXProject section */
+/* Begin PBXGroup section */
+  A00000000000000000000002 = { isa = PBXGroup; children = (A00000000000000000000003 /* Products */, ); sourceTree = "<group>"; };
+  A00000000000000000000003 /* Products */ = { isa = PBXGroup; children = (); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+  A00000000000000000000004 /* Partyline */ = {
+   isa = PBXNativeTarget;
+   name = Partyline;
+   productName = Partyline;
+   productType = "com.apple.product-type.application";
+   buildConfigurationList = A00000000000000000000005;
+   buildPhases = ();
+   buildRules = ();
+   dependencies = ();
+  };
+/* End PBXNativeTarget section */
+/* Begin XCConfigurationList section */
+  A00000000000000000000005 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000006 /* Debug */, A00000000000000000000007 /* Release */, ); defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+/* Begin XCBuildConfiguration section */
+  A00000000000000000000006 /* Debug */ = { isa = XCBuildConfiguration; name = Debug; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = sh.partyline.mobile; IPHONEOS_DEPLOYMENT_TARGET = 16.0; DEVELOPMENT_TEAM = TESTTEAM; }; };
+  A00000000000000000000007 /* Release */ = { isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = sh.partyline.mobile; IPHONEOS_DEPLOYMENT_TARGET = 16.0; DEVELOPMENT_TEAM = TESTTEAM; }; };
+/* End XCBuildConfiguration section */
+ };
+ rootObject = A00000000000000000000001;
+}
