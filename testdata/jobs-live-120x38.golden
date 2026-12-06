@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs  4    L Loops
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  jobs › briefing › run run-live                                                     ● running · time used 15:00 / 30m
+  ╭────────────────────╮ ╭────────────────────╮ ╭────────────────────╮ ╭─────────────────────╮ ╭─────────────────────╮
+  │ ✓ worktree         │ │ ● engine           │ │ validate           │ │ memory              │ │ deliver             │
+  │ done 1:00          │ │ current 14:00      │ │ pending            │ │ skipped             │ │ pending             │
+  ╰────────────────────╯ ╰────────────────────╯ ╰────────────────────╯ ╰─────────────────────╯ ╰─────────────────────╯
+  
+  ╭──────────────────────────────────────────────────────────────────────────╮  ╭────────────────────────────────────╮
+  │ ACTIVITY · following                                                     │  │ THIS RUN CAN                       │
+  │ 17:59:54 search Engine event search                                      │  │ can read its repository            │
+  │ 17:59:55 open Engine event open                                          │  │ can write its worktree             │
+  │ 17:59:56 find Engine event find                                          │  │ can use the network                │
+  │ 17:59:57 command Engine event command                                    │  │ cannot search the web              │
+  │ 17:59:58 message Engine event message                                    │  │ cannot write outside run paths     │
+  │ 17:59:59 turn Engine event turn                                          │  │ can read the Codex login it runs   │
+  │                                                                          │  │ on                                 │
+  │                                                                          │  ╰────────────────────────────────────╯
+  │                                                                          │  ╭────────────────────────────────────╮
+  │                                                                          │  │ SO FAR                             │
+  │                                                                          │  │ searches 4 · web opens 3           │
+  │                                                                          │  │ commands 2 · messages 1            │
+  │                                                                          │  │ tokens in 1200 · out 500           │
+  │                                                                          │  ╰────────────────────────────────────╯
+  │                                                                          │  ╭────────────────────────────────────╮
+  │                                                                          │  │ WHEN IT ENDS                       │
+  │                                                                          │  │ Deliver result to slack            │
+  │                                                                          │  ╰────────────────────────────────────╯
+  │                                                                          │                                        
+  │                                                                          │                                        
+  │                                                                          │                                        
+  ╰──────────────────────────────────────────────────────────────────────────╯                                        
+  
+  
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  s stop   l raw log   f follow   w worktree   ↑↓ scroll
+  pgup/pgdown page
+  S O J L switch screen   esc back
