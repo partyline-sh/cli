@@ -1,0 +1,45 @@
+  ☎ partyline                                                                                                 Claude 19% week   Codex 47% week
+
+   S Sessions    O All sessions    J Jobs    L Loops 1    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                      input  cache write   cache read       output
+  Today                   0            0            0            0
+  Last 7 days            2k           22           5k          366
+
+  LIMITS    week left         resets       5-hour left
+  Claude    ━━━━━━━━━━  19%   —            ━━━━━━━━━━  60%
+  Codex     ━━━━━━━━━━  47%   —            no 5-hour limit
+  fresh = input + cache writes + output
+  PER DAY  fresh                                     TOP PROJECTS                                                            fresh  cache read
+  Tue 03-03                                      0     /work/loop-tree                                                          1k          4k
+  Mon 03-02 ███████████████████████████████     2k     /work/beta                                                               1k         600
+  Sun 03-01 ██                                 170     /work/alpha                                                             194         308
+  Sat 02-28                                      0
+  Fri 02-27                                      0   TOP MODELS                                                              fresh  cache read
+  Thu 02-26                                      0     acme/coder                                                               1k          3k
+  Wed 02-25                                      0     acme/coder-mini                                                         540         200
+                                                       acme/secure-large                                                       269          1k
+                                                       acme/secure-small                                                        90         608
+
+                                                     TOP SESSIONS                                                            fresh  cache read
+                                                     ▸ loop a1b2c3                                                              1k          4k
+                                                       beta · codex cdx-1                                                       1k         600
+                                                       alpha · claude sess-a                                                   194         308
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ↑↓ session   ⏎ does nothing: a loop is not a session
+  S O J L U switch screen   esc close

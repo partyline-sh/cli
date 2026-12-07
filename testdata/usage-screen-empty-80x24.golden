@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J    L 1    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+                      input  cache write   cache read       output
+  Today                   0            0            0            0
+  Last 7 days             0            0            0            0
+
+  LIMITS    week left         resets       5-hour left
+  Claude    ━━━━━━━━━━  19%   —            ━━━━━━━━━━  60%
+  Codex     ━━━━━━━━━━  47%   —            no 5-hour limit
+  fresh = input + cache writes + output
+  No tokens have been counted yet.
+  Usage appears here once an engine has written history on this machine.
+
+
+
+
+
+
+
+
+
+
+
+  S O J L U switch screen   esc close
