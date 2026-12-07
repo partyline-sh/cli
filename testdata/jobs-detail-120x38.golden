@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs  4    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs      jobs › briefing
+  ╭──────────────────────────────────────────────────────────────────────────╮  ╭────────────────────────────────────╮
+  │ LAST RUN                                                                 │  │ SETUP                              │
+  │ succeeded · Sun 02:00 · 2m0s                                             │  │ does       Repository updates      │
+  │ Run ID: run-brief · trigger: schedule                                    │  │ engine     codex · default         │
+  │                                                                          │  │ when       daily 07:00             │
+  │ Three items ready for review.                                            │  │ timezone   Asia/Tokyo              │
+  │                                                                          │  │ catch-up   —                       │
+  │  delivery: delivered   memory: updated                                   │  │ limit      30 minutes              │
+  │                                                                          │  │ can        write-worktree network  │
+  │ ITEM-42 Example finding                                                  │  │ prompt     —                       │
+  │ Second finding                                                           │  │                                    │
+  │                                                                          │  │ approved here                      │
+  │ b briefing · f feedback · N resend                                       │  │ e edit · changes require re-       │
+  ╰──────────────────────────────────────────────────────────────────────────╯  │ approval                           │
+                                                                                ╰────────────────────────────────────╯
+  ╭──────────────────────────────────────────────────────────────────────────╮                                        
+  │ HISTORY · Page 1/1                                                       │  ╭────────────────────────────────────╮
+  │ WHEN                 TOOK    RESULT        SLACK                         │  │ MEMORY                             │
+  │ › Sun 02:00            2m0s    succeeded     delivered                   │  │ agent/ 1 files · 120 bytes         │
+  │   Three items ready for review.                                          │  │ Last saved: Sun 02:00              │
+  │                                                                          │  │ human/ 1 files · 80 bytes          │
+  │ enter open selected run                                                  │  │ Last saved: Sun 01:00              │
+  ╰──────────────────────────────────────────────────────────────────────────╯  │                                    │
+                                                                                │ m browse memory · f give feedback  │
+                                                                                │ the job can read your feedback but │
+                                                                                │ never change it                    │
+                                                                                ╰────────────────────────────────────╯
+  
+  
+  
+  
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  r run now   p pause   e edit   b briefing   N resend   f feedback   m memory
+  ↑↓ history   enter run   PgUp/PgDn page
+  S O J L U switch screen   esc back
