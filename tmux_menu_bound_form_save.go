@@ -1,0 +1,35 @@
+package main
+
+import "strings"
+
+// After the form saves: back to the boundary's screen it was opened from, with what the save
+// warned of (the running sessions `ptln boundary edit` lists as not kept from the boundaries).
+
+// backToDetail returns to the edited boundary's screen, found again by its name or first folder;
+// screen bsNone when it is not there any more.
+func (m menuModel) backToDetail(f boundForm, name string) menuModel {
+	for _, g := range m.bui.groups {
+		if strings.EqualFold(g.Name, name) || len(g.Folders) > 0 && f.edit != nil && len(f.edit.Folders) > 0 && g.Folders[0].Path == f.edit.Folders[0].Path {
+			m.bui.screen, m.bui.group, m.bui.sel = bsDetail, g.key(), 0
+			return m
+		}
+	}
+	m.bui.screen = bsNone
+	return m
+}
+
+// uncoveredIn is uncoveredSessions' list in what a command printed, as one line; "" when none.
+func uncoveredIn(printed string) string {
+	_, list, ok := strings.Cut(printed, uncoveredHead+":\n")
+	if !ok {
+		return ""
+	}
+	var names []string
+	for _, line := range strings.Split(list, "\n") {
+		if !strings.HasPrefix(line, "  ") {
+			break
+		}
+		names = append(names, strings.TrimSpace(line))
+	}
+	return "Not kept from the boundaries until restarted: " + strings.Join(names, "; ") + " (" + shiftKey("R") + " on a boundary's screen)"
+}

@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J Jobs  4    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  jobs › briefing › run run-live
+  ● running · time used 15:00 / 30m
+  ╭────────────╮ ╭────────────╮ ╭────────────╮ ╭─────────────╮ ╭─────────────╮
+  │ ✓ worktree │ │ ● engine   │ │ validate   │ │ memory      │ │ deliver     │
+  │ done 1:00  │ │ current    │ │ pending    │ │ skipped     │ │ pending     │
+  ╰────────────╯ │ 14:00      │ ╰────────────╯ ╰─────────────╯ ╰─────────────╯
+                 ╰────────────╯                                               
+  
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ ACTIVITY · following                                                     │
+  │ 17:59:57 command Engine event command                                    │
+  │ 17:59:58 message Engine event message                                    │
+  │ 17:59:59 turn Engine event turn                                          │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ RUN FACTS                                                                │
+  
+  
+  ────────────────────────────────────────────────────────────────────────────
+  s stop   l raw log   f follow   w worktree   ↑↓ scroll
+  pgup/pgdown page
+  S O J L U switch screen   esc back
