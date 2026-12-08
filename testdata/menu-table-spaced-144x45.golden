@@ -1,0 +1,45 @@
+  ☎ partyline
+
+   S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                                              1 working · 1 needs you
+
+  b web page: usage in your browser
+
+ ▌☎ 1   acme api                       /work/acme/api                         acme/secure-large   needs you
+
+ ▎  2   acme web frontend              /work/acme/web                         acme/coder          ⠋ working 37s · Running
+
+  ☎ 3   notes                          /work/notes                            acme/coder-mini
+
+    4   a session whose title runs …   /work/a/folder/deep/enough/to/be/cu…   codex
+
+    5   extra 5                        /work/extra                            claude
+
+    6   extra 6                        /work/extra                            claude
+
+    7   extra 7                        /work/extra                            claude
+
+    8   extra 8                        /work/extra                            claude
+
+    9   extra 9                        /work/extra                            claude
+
+   10   extra 10                       /work/extra                            claude
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open   1-9 jump   r rename   ⇧P phone   x close tab   tab commands
+  S O J L U switch screen   / search   esc close

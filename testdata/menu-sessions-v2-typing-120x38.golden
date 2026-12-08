@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                      1 working · 1 needs you
+
+  b web page: usage in your browser
+
+ ▌☎1   acme api                 /work/acme/api            acme/secure-large   needs you
+
+ ▎ 2   acme web frontend        /work/acme/web            acme/coder          ⠋ working 37s · Running: go test ./inte…
+       ▾ 2 subagents · 1 builder working  ← close · s
+           subagent  Audit the token flow  working
+           subagent  Find every caller of the login handler  working
+           builder   acme-api · step 2 of 5  working
+
+  ☎3   notes                    /work/notes               acme/coder-mini
+       ▸ 1 subagent working
+
+   4   a session whose title…   /work/a/folder/deep/en…   codex
+
+
+
+
+
+
+
+
+
+
+  ╭─ new session · claude · default model · /work/acme/web ⎇ main ───────────────────────────────────────────────────╮
+  │ ❯ add tests for the login handler▏                                                                               │
+  ╰─ ⏎ start · ^F folder · ^E engine · ^O model · ^W new worktree · esc leave ───────────────────────────────────────╯
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  type a task   ⏎ start a session on it   ^U clear
+  esc leave the box

@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+  OPEN TABS  tab commands          1 working · 1 needs you
+  b web page: usage in your browser
+ ▌☎1  acme api        acme/secure…  needs you
+ ▎ 2  acme web fron…  acme/coder    ⠋ 37s · Running: go t…
+       ▾ 2 subagents · 1 builder working  ← close · s
+           subagent  Audit the token flow  working
+           subagent  Find every caller of the login handl…
+           builder   acme-api · step 2 of 5  working
+  ☎3  notes           acme/coder-…
+       ▸ 1 subagent working
+   4  a session who…  codex
+  ❯ add tests for the login handler▏
+  ────────────────────────────────────────────────────────
+  type a task   ⏎ start a session on it   ^F folder
+  esc leave the box

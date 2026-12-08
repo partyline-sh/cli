@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+  ▌ Name      FINANCE█
+
+    Engines   which may start here
+      [x] claude
+      [ ] codex
+      [ ] gemini
+      [x] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+      [ ] prime-agent
+
+    Models    which those engines may use (the full id; *…
+      [ ] acme/secure-large            opencode
+  ────────────────────────────────────────────────────────
+  ↑↓ move   space tick   ⏎ on Save saves
+  esc back
