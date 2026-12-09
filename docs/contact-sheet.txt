@@ -1,0 +1,1665 @@
+Partyline dark · 80x24 · fixed fixtures, 2026-10-27 12:00 UTC
+
+=== ctrl-\ menu / list ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  OPEN TABS  tab commands                              1 working · 1 needs you
+
+  b web page: usage in your browser
+
+ ▌ 1   Build CSV export   needs you
+
+   2   Review tests       ⠋ working
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open   1-9 jump   r rename   ⇧P phone   x close tab
+  S O J L U switch screen   / search   esc close
+
+=== ctrl-\ menu / filter ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  OPEN TABS  tab commands  / export                    1 working · 1 needs you
+
+  b web page: usage in your browser
+
+ ▌ 1   Build CSV export   needs you
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  type to filter   ⏎ done
+  esc clear
+
+=== ctrl-\ menu / no match ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  OPEN TABS  tab commands  / missing                   1 working · 1 needs you
+
+  b web page: usage in your browser
+
+  no session matches
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  type to filter   ⏎ done
+  esc clear
+
+=== ctrl-\ menu / commands ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  COMMANDS  tab open tabs                              1 working · 1 needs you
+  for #1 Build CSV export
+  start and open  ───────────────────────────────────────────────────────────
+ ▎n   new session — engine · permissions · worktree
+  ⇧N  new AI session — engine · permissions
+  t   shell window
+  o   launcher (full browser)
+  k   contractors — Loops Contractors tab
+  ,   settings — who builds and reviews your loops
+  p   phone — install the remote app and pair it
+  r   relay — your phone relay: deploy, update, token
+  a   approve — loops waiting for you
+  c   chat — the room your sessions share
+  l   loops — what needs you, then planned, in progress, in review, done
+  j   jobs — schedules and run history
+  u   usage — tokens today and this week, by project, model and session
+  b   web page — usage in your browser
+  the session's agent  ──────────────────────────────────────────────────────
+   ↓ more
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ run   tab sessions
+  S O J L U switch screen   / search   esc close
+
+=== ctrl-\ menu / confirm x ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  COMMANDS  tab open tabs                              1 working · 1 needs you
+  for #1 Build CSV export
+   ↑ more
+  l   loops — what needs you, then planned, in progress, in review, done
+  j   jobs — schedules and run history
+  u   usage — tokens today and this week, by project, model and session
+  b   web page — usage in your browser
+  the session's agent  ──────────────────────────────────────────────────────
+  w   fork to a git worktree
+  g   keep-going — auto-continue the agent
+  panes  ────────────────────────────────────────────────────────────────────
+  [   scroll the highlighted session
+  |   split — bring the highlighted session in beside this one
+  -   unsplit — move it back to its own tab
+  \   shell pane beside this one
+ ▎x   sure? press x again — close the highlighted session
+  leave  ────────────────────────────────────────────────────────────────────
+  q   detach — everything keeps running
+  ⇧Q  quit all — close every session (resume: ptln --resume)
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ run   tab sessions
+  S O J L U switch screen   / search   esc close
+
+=== ctrl-\ menu / confirm Q ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  COMMANDS  tab open tabs                              1 working · 1 needs you
+  for #1 Build CSV export
+   ↑ more
+  l   loops — what needs you, then planned, in progress, in review, done
+  j   jobs — schedules and run history
+  u   usage — tokens today and this week, by project, model and session
+  b   web page — usage in your browser
+  the session's agent  ──────────────────────────────────────────────────────
+  w   fork to a git worktree
+  g   keep-going — auto-continue the agent
+  panes  ────────────────────────────────────────────────────────────────────
+  [   scroll the highlighted session
+  |   split — bring the highlighted session in beside this one
+  -   unsplit — move it back to its own tab
+  \   shell pane beside this one
+  x   close the highlighted session
+  leave  ────────────────────────────────────────────────────────────────────
+  q   detach — everything keeps running
+ ▎⇧Q  sure? press ⇧Q again — quit all — close every session (resume: ptln --…
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ run   tab sessions
+  S O J L U switch screen   / search   esc close
+
+=== ctrl-\ menu / refusal ===
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  COMMANDS  tab open tabs                              1 working · 1 needs you
+  for #1 Build CSV export
+   ↑ more
+  l   loops — what needs you, then planned, in progress, in review, done
+  j   jobs — schedules and run history
+  u   usage — tokens today and this week, by project, model and session
+  b   web page — usage in your browser
+  the session's agent  ──────────────────────────────────────────────────────
+  w   fork to a git worktree
+  g   keep-going — auto-continue the agent
+  panes  ────────────────────────────────────────────────────────────────────
+  [   scroll the highlighted session
+  |   split — bring the highlighted session in beside this one
+  -   unsplit — move it back to its own tab
+  \   shell pane beside this one
+  x   close the highlighted session
+  leave  ────────────────────────────────────────────────────────────────────
+  q   detach — everything keeps running
+ ▎⇧Q  quit all — close every session (resume: ptln --resume)
+  ────────────────────────────────────────────────────────────────────────────
+  Action refused.
+  S O J L U switch screen   / search   esc close
+
+=== approval popup / list ===
+
+  1 WAITING FOR YOU
+  ─────────────────────────
+
+  ‼ brief              a1b2c3  alpha  CSV export
+
+
+  ⏎ open   ↑↓ move   a approve   s stop   esc close
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== approval popup / brief ===
+
+  APPROVE A LOOP
+  ──────────────────────
+
+  ‼ loop a1b2c3 1 of 1 waiting
+
+  goal       Export tickets as CSV.
+
+  WHAT RUNS
+  where      alpha · tab 1 claude
+  brief      first version
+  checks      $ go test ./...
+  reviewers  claude,codex
+
+  approving  runs the checks now as a baseline; then the session builds, and
+             partyline checks and reviews each round
+
+  a approve   r reject with a note   v full brief   s stop   esc close
+
+
+
+
+
+
+
+=== approval popup / full brief ===
+
+  FULL BRIEF
+  ──────────────────
+  # CSV export
+
+  ## Goal
+  Export tickets as CSV.
+
+  ## Scope
+  Add a CSV exporter with tests.
+
+  ## Batch review
+  Both reviewers agree; no open P1.
+
+
+
+
+
+
+
+
+  esc back   ↑↓ scroll
+
+
+
+=== approval popup / confirm ===
+
+  APPROVE A LOOP
+  ──────────────────────
+
+  ‼ loop a1b2c3 1 of 1 waiting
+
+  goal       Export tickets as CSV.
+
+  WHAT RUNS
+  where      alpha · tab 1 claude
+  brief      first version
+
+  type this code to approve loop a1b2c3
+
+  █   █   █████     █     █████
+  █   █       █    ██         █
+  █████   █████     █        █
+      █   █         █       █
+      █   █████    ███      █
+                  ▀▀▀▀▀
+
+  typed  42··   esc cancel   pgup/pgdn more
+
+
+
+=== approval popup / done ===
+
+  DONE
+  ────────────
+
+  ✓ Approved  loop a1b2c3
+
+  1 more waiting: back to the list in 3 seconds
+
+  esc now
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== approval popup / reject note ===
+
+  APPROVE A LOOP
+  ──────────────────────
+
+  ‼ loop a1b2c3 1 of 1 waiting
+
+  goal       Export tickets as CSV.
+
+  WHAT RUNS
+  where      alpha · tab 1 claude
+  brief      first version
+  checks      $ go test ./...
+  reviewers  claude,codex
+
+  approving  runs the checks now as a baseline; then the session builds, and
+             partyline checks and reviews each round
+
+  Reject with a note for the session:
+  > Add a failure-path test.
+  ⏎ send   esc cancel
+
+
+
+
+
+=== approval popup / dispute ===
+
+  DECIDE A DISPUTED FINDING
+  ─────────────────────────────────
+
+  ‼ F1-1 on loop a1b2c3  alpha · tab 1 claude
+
+  THE FINDING
+  where      export.go:12
+  code        write(row)
+
+  CODEX SAYS
+  problem    The error is ignored.
+  fix        Return the write error.
+
+  THE SESSION SAYS
+  why not    The caller checks the stream error.
+
+  f fix it   d dismiss the finding   v full brief   esc close
+
+
+
+
+
+
+
+=== approval popup / review ===
+
+  APPROVE A BATCH
+  ───────────────────────
+
+  ‼ loop a1b2c3 1 of 1 waiting
+
+  goal       Export tickets as CSV.
+
+  WHAT RUNS
+  where      alpha · tab 1 claude
+  brief      first version
+  checks      $ go test ./...
+  reviewers  claude,codex
+
+  BATCH REVIEW
+  result     Both reviewers agree; no open P1. (v shows them)
+
+  approving  approves every step below; they run one after another without
+             stopping, each checked and reviewed. Disputed findings wait for
+             you; a failed step stops the batch
+
+  a approve   r reject with a note   v full brief   s stop   esc close
+
+
+
+=== approval popup / running review ===
+
+  RUNNING LOOP
+  ────────────────────
+
+  / loop a1b2c3 1 of 1
+
+  step       CSV export
+  state      checking · round 1
+  now        building CSV export
+  reviewers  claude reading · codex reading
+
+  s stop the loop   esc close
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== approval popup / running run ===
+
+  RUNNING LOOP
+  ────────────────────
+
+  / loop a1b2c3 1 of 1
+
+  step       CSV export
+  state      building · round 1
+  now        building CSV export
+
+  s stop the loop   esc close
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== approval popup / empty ===
+
+  APPROVALS
+  ─────────────────
+
+  Nothing is waiting for you.
+
+  esc close
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== Loops board / list ===
+  ☎ partyline    S    O    J    L Loops  1    U
+  ────────────────────────────────────────────────────────────────────────────
+   Board   Contractors 0      watcher not running
+  NEEDS YOU  1 of 1        BACKLOG  0               PLANNED  1
+
+  ▌ CSV export                                      ▌ Document exporter
+  ▌ approve · waiting 2m                            ▌ queued · step 4 of 5
+  ▌ a1b2c3 · alpha                                  ▌ -0 · beta
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ←→ columns   ↑↓ cards   pgup/pgdn page   ⏎ open   a approve   c continue
+  e edit   s stop   d delete   o older   r repo   tab contractors   , settings
+  S O J L U switch screen   / search   esc close
+
+=== Loops board / detail ===
+  ☎ partyline    S    O    J    L Loops  1    U
+  ────────────────────────────────────────────────────────────────────────────
+  CSV EXPORT
+  ──────────────────
+  Round 1
+  Checks: passed
+  Review: codex done · no open P1
+
+  Round 2
+  Checks: passed
+  Review: claude reading
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ scroll   a approve   s stop
+  S O J L U switch screen   esc back
+
+=== Loops board / empty welcome ===
+  ☎ partyline    S    O    J    L Loops  1    U
+  ────────────────────────────────────────────────────────────────────────────
+   Board   Contractors 0      watcher not running
+  NEEDS YOU  0             BACKLOG  0               PLANNED  0
+
+  Nothing here.                                     Nothing here.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ←→ columns   ↑↓ cards   pgup/pgdn page   ⏎ open   a approve   c continue
+  e edit   s stop   d delete   o older   r repo   tab contractors   , settings
+  S O J L U switch screen   / search   esc close
+
+=== Loops / Contractors ===
+  ☎ partyline    S    O    J    L Loops  1    U
+  ────────────────────────────────────────────────────────────────────────────
+   Board    Contractors 1
+  RUNNING
+  › ⠋ codex · Build CSV export · 1m
+    loop a1b2c3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓/jk select   ⏎ full view   tab board
+  S O J L U switch screen   esc close
+
+=== chat popup / conversation ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+  partyline chat · ctrl-o dock · ctrl-t tab · @ mentions · drag copies · whe…
+
+  you · 12:00 · #1
+  ▎ can someone check the build?
+
+  codex-1 · 12:00 · #2
+    on it
+
+  − + agents 0/16 ▯▯▯▯▯▯ since you spoke
+  codex-1 working · 2m
+  you › thanks
+
+=== chat popup / history search ===
+
+
+
+
+
+
+
+
+
+
+
+
+  partyline chat · ctrl-o dock · ctrl-t tab · @ mentions · drag copies · whe…
+
+  you · 12:00 · #1
+  ▎ can someone check the build?
+
+  codex-1 · 12:00 · #2
+    on it
+
+  − + agents 0/16 ▯▯▯▯▯▯ since you spoke
+  codex-1 working · 2m
+  history: check the build
+  search ›
+
+=== chat popup / pinned tab ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+  partyline chat · esc or ctrl-t closes this tab · @ mentions · drag copies …
+
+  you · 12:00 · #1
+  ▎ can someone check the build?
+
+  codex-1 · 12:00 · #2
+    on it
+
+  − + agents 0/16 ▯▯▯▯▯▯ since you spoke
+  codex-1 working · 2m
+  you › thanks
+
+=== popup form / choice ===
+☎  New / Run
+
+start something new — opens in a new tab
+1  new AI session  claude · codex · gemini · opencode · goose · antigravity
+2  blank terminal  just a shell, in a directory you pick
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== popup form / worktree choice ===
+☎  Worktrees
+
+f  fork this session into a worktree  parallel agent, shared memory
+l  list this repo's worktrees
+r  remove a worktree  guarded — never the repo
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== popup form / pick ===
+☎  Switch thread
+
+ 1  CSV export
+ 2  Review tests
+attach ›
+
+digits pick · ↑↓ · q / esc / ⏎ cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== popup form / long pick ===
+☎  Switch thread
+
+↑ more
+14  thread 14
+15  thread 15
+16  thread 16
+17  thread 17
+18  thread 18
+19  thread 19
+20  thread 20
+21  thread 21
+22  thread 22
+23  thread 23
+24  thread 24
+25  thread 25
+26  thread 26
+27  thread 27
+28  thread 28
+29  thread 29
+30  thread 30
+attach › 24
+
+N ⏎ pick · ↑↓ · q / esc cancel
+
+
+=== popup form / ask ===
+☎  Fork into worktree
+
+worktree name › csv-export
+enter for feature
+
+⏎ accept · ctrl-u clear · esc cancel · lone q cancels
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== popup form / confirm ===
+☎  Remove a worktree
+
+delete the worktree directory? [y/N]
+
+y yes · n no · ⏎ default · q / esc cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== popup form / note ===
+☎  Worktrees
+
+feature  /workspace/feature
+fix      /workspace/fix
+
+any key back
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=== Jobs / form ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / FORM
+  ───────────────────
+
+  > Repository: /workspace/repo
+    Name: daily
+    Prompt file: prompt.md
+    Trigger: daily 07:00
+    Engine: codex
+    Capabilities: read-repo,full
+    Mode: local-only
+    Timezone: America/Vancouver
+    Notify (slack or empty):
+    State (true or false):
+    Description:
+    Model (empty for default):
+  Triggers: hourly | daily HH:MM | weekly DAY HH:MM
+  DAY: sun mon tue wed thu fri sat
+  event:<name>: loop.accepted, loop.ready, loop.pr_ready,
+  pr.merged, session.idle, chat.message
+  tab fields · ctrl-u clear · enter review · esc cancel
+
+
+=== Jobs / review ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / REVIEW
+  ─────────────────────
+
+  Review jobs.yaml diff. Enter confirms; Esc goes back.
+  --- a/.partyline/jobs.yaml
+  +++ b/.partyline/jobs.yaml
+  @@ -0,0 +1,4 @@
+  +jobs:
+  +    daily:
+  +        engine: codex
+  +        prompt: prompt.md
+
+
+
+
+
+
+
+
+  ↑↓ scroll · enter confirm · esc back
+
+
+=== Jobs / delete ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / DELETE
+  ─────────────────────
+
+  Review jobs.yaml diff. Enter confirms; Esc goes back.
+  Delete job: daily
+  --- a/.partyline/jobs.yaml
+  +++ b/.partyline/jobs.yaml
+  @@ -0,0 +1,4 @@
+  +jobs:
+  +    daily:
+  +        engine: codex
+  +        prompt: prompt.md
+
+
+
+
+
+
+
+  ↑↓ scroll · enter confirm · esc back
+
+
+=== Jobs / approve ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / APPROVE
+  ──────────────────────
+
+  Job: daily
+  Exact definition hash:
+  91b2c75841fc1df62203413ee2f999c94716613d49a9d720c1e5a22038e44ab8
+  Requested capabilities:
+  read-repo
+  full
+  Enter approves this exact definition on this machine.
+
+
+
+
+
+
+
+
+
+  ↑↓ scroll · enter confirm · esc back
+
+
+=== Jobs / full ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / FULL
+  ───────────────────
+
+  Job: daily
+  Exact definition hash:
+  91b2c75841fc1df62203413ee2f999c94716613d49a9d720c1e5a22038e44ab8
+  Requested capabilities:
+  read-repo
+  full
+
+  Confirm full access again: bypass sandbox and approvals.
+  Enter explicitly authorises full access on this machine.
+
+
+
+
+
+
+
+  ↑↓ scroll · enter confirm · esc back
+
+
+=== Jobs / accept ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  JOBS / ACCEPT
+  ─────────────────────
+
+  Run: run-42
+  Termination was not proven.
+  Processes may still be running.
+  Accept explicitly releases this job's lock.
+  Enter confirms Accept; Esc cancels.
+
+
+
+
+
+
+
+
+
+
+
+  ↑↓ scroll · enter confirm · esc back
+
+
+=== Usage / totals ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+                      input  cache write   cache read       output
+  Today                 41k          12k         2.3M           9k
+  Last 7 days          310k          96k        18.4M          71k
+  fresh = input + cache writes + output
+  PER DAY  fresh                         TOP PROJECTS                    fresh
+  Tue 10-27 ▆▆▆▆▆▆▆▆▆▁▁▁▁▁▁▁▁▁▁    59k     /workspace/alpha               294k
+  Mon 10-26 ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆   127k     /workspace/beta                183k
+  Sun 10-25 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0   TOP MODELS                      fresh
+  Sat 10-24 ▆▆▆▆▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁    33k     acme/secure-large              328k
+  Fri 10-23 ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▁▁▁▁    97k     acme/coder                     149k
+  Thu 10-22 ▆▆▆▆▆▆▆▆▆▆▆▆▁▁▁▁▁▁▁    75k   TOP SESSIONS                    fresh
+  Wed 10-21 ▆▆▆▆▆▆▆▆▆▁▁▁▁▁▁▁▁▁▁    56k   ▸ alpha · claude 3f2a9c1e        220k
+                                           loop a1b2c3                    110k
+  LAST 1 WEEKS  fresh, seven days each
+  10-21–10-27  ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆   449k
+
+
+
+
+
+  ↑↓ session   ⏎ switch to it
+  S O J L U switch screen   esc close
+
+=== Usage / empty, indexing ===
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  indexing            input  cache write   cache read       output
+  Today                   0            0            0            0
+  Last 7 days             0            0            0            0
+  fresh = input + cache writes + output
+  PER DAY  fresh
+                                         Reading the history of every engine on
+                                         The figures appear here as soon as it i
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  S O J L U switch screen   esc close
+
+=== launcher popup / list ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  1 project · 2 sessions        sorted by last used
+  ▾ alpha                                     │ alpha
+      1h   codex    Review tests              │
+      2h   claude   Export tickets as CSV     │ folder   /projects/alpha
+                                              │ sessions 2
+                                              │ last     1h ago · Review tests
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ←→ ⏎ fold   x delete its sessions   a automated
+  S O J L U switch screen   / search   ? keys   esc close
+
+=== launcher popup / preview ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  1 project · 2 sessions        sorted by last used
+  ▾ alpha                                     │ Review tests
+      1h   codex    Review tests              │ codex · fixture
+      2h   claude   Export tickets as CSV     │
+                                              │ folder   /projects/alpha
+                                              │ branch   main
+                                              │ active   1h ago
+                                              │
+                                              │ FIRST PROMPT
+                                              │ Export tickets as CSV.
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ scroll   tab back to the list
+  S O J L U switch screen   / search   ? keys   esc back
+
+=== launcher popup / search ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  1 project · 1 session        / Export▏
+  ▾ alpha                                     │ Export tickets as CSV
+      2h   claude   Export tickets as CSV     │ claude · fixture
+                                              │
+                                              │ folder   /projects/alpha
+                                              │ branch   main
+                                              │ active   2h ago
+                                              │
+                                              │ FIRST PROMPT
+                                              │ Export tickets as CSV.
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ←→ fold   ⏎ open in a tab   | split   r rename   x delete
+  ? keys   esc clear
+
+=== launcher popup / rename ===
+
+
+
+
+
+
+
+
+                     ╭─┤ rename session ├─────────────────╮
+                     │ was: Review tests                  │
+                     │                                    │
+                     │ CSV export                         │
+                     │                                    │
+                     │ ⏎ save · empty resets · esc cancel │
+                     ╰────────────────────────────────────╯
+
+
+
+
+
+
+
+
+
+
+=== launcher popup / delete confirm ===
+
+
+
+
+
+
+                    ╭─┤ ⚠ delete session ├────────────────╮
+                    │ Review tests                        │
+                    │ codex · test-rev                    │
+                    │                                     │
+                    │ ⎇ main  ⚠ 3 uncommitted             │
+                    │ ⚠ last used 2h ago                  │
+                    │                                     │
+                    │ recoverable from ~/.partyline/trash │
+                    │                                     │
+                    │ [y] delete   [n] cancel             │
+                    ╰─────────────────────────────────────╯
+
+
+
+
+
+
+
+
+=== launcher popup / permission picker ===
+
+
+
+
+
+
+
+
+                      ╭─┤ resume codex ├─────────────────╮
+                      │ ▸ default                        │
+                      │   full-auto                      │
+                      │   ⚠ bypass                       │
+                      │   custom…                        │
+                      │                                  │
+                      │ ↑↓ pick · ⏎ go · esc cancel      │
+                      ╰──────────────────────────────────╯
+
+
+
+
+
+
+
+
+
+=== launcher popup / permission armed ===
+
+
+
+
+
+
+
+
+                      ╭─┤ resume codex ├─────────────────╮
+                      │   default                        │
+                      │   full-auto                      │
+                      │ ▸ ⚠ bypass — ⏎ AGAIN to confirm  │
+                      │   custom…                        │
+                      │                                  │
+                      │ ⚠ ⏎ again to confirm             │
+                      ╰──────────────────────────────────╯
+
+
+
+
+
+
+
+
+
+=== launcher popup / custom flags ===
+
+
+
+
+
+
+
+
+
+                      ╭─┤ resume codex ├─────────────────╮
+                      │ custom flags:                    │
+                      │   --verbose                      │
+                      │                                  │
+                      │ ⏎ run · esc back                 │
+                      ╰──────────────────────────────────╯
+
+
+
+
+
+
+
+
+
+
+=== launcher popup / help ===
+Session launcher · keys
+
+↑ ↓ · j k  move the selection          │ d  view the session repo's git diff
+g · G  jump to top · bottom            │ /  search (esc clears)
+→ ←  expand · collapse a project (⏎ o… │ s  cycle sort: last used · oldest · p…
+⏎  open the highlighted session (▸liv… │ R  refresh the list (pick up newly-st…
+esc  jump back to the session you cam… │ a  show / hide agent + automated sess…
+space  select; ⏎ then opens all selec… │ p  pin
+    once live: ctrl-\ ←/→ or 1-9 swit… │ x  delete — confirms first, showing b…
+|  open in split — pick two sessions,… │     files move to ~/.partyline/trash …
+N  new session NOW — default engine, … │ t  cycle colour theme: Partyline · Bl…
+ctrl-n  the same, with permissions by… │ D  open partyline docs in your browser
+n  new — an AI session with options, … │ S · J · L  switch to Sessions · Jobs …
+o  open the session in a new terminal… │ ?  this help
+r  rename (custom title for findabili… │ q  close launcher popup
+→ · tab  focus the detail pane (↑↓ sc…
+press any key to close
+
+
+
+
+
+
+
+
+=== launcher popup / flash ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  1 project · 2 sessions        sorted by last used
+  ▾ alpha                                     │ Review tests
+      1h   codex    Review tests              │ codex · fixture
+      2h   claude   Export tickets as CSV     │
+                                              │ folder   /projects/alpha
+                                              │ branch   main
+                                              │ active   1h ago
+                                              │
+                                              │ FIRST PROMPT
+                                              │ Export tickets as CSV.
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  Session pinned
+  S O J L U switch screen   / search   ? keys   esc close
+
+=== launcher popup / marked ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  1 project · 2 sessions        sorted by last used
+  ▾ alpha                                     │ Review tests
+      1h   codex    Review tests              │ codex · fixture
+    ✓ 2h   claude   Export tickets as CSV     │
+                                              │ folder   /projects/alpha
+                                              │ branch   main
+                                              │ active   1h ago
+                                              │
+                                              │ FIRST PROMPT
+                                              │ Export tickets as CSV.
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  1 selected   ⏎ open all in one tab   space toggle
+  S O J L U switch screen   / search   ? keys   esc clear
+
+=== launcher popup / empty ===
+  ☎ partyline    S Sessions    O All sessions     J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────
+  0 projects · 0 sessions        / no match
+  no sessions match                           │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+                                              │
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ←→ fold   ⏎ open in a tab   | split   r rename   x delete
+  S O J L U switch screen   / search   ? keys   esc close
+
+=== welcome / door 1 ===
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                         multiplayer for your terminal
+
+
+                            ▸ ↵  resume last session
+                              n  new session
+                              /  find a session
+
+                     ↑↓ · jk choose · ⏎ open · q / esc quit
+
+
+
+
+
+
+
+
+=== welcome / door 2 ===
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                         multiplayer for your terminal
+
+
+                              ↵  resume last session
+                            ▸ n  new session
+                              /  find a session
+
+                     ↑↓ · jk choose · ⏎ open · q / esc quit
+
+
+
+
+
+
+
+
+=== welcome / door 3 ===
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                         multiplayer for your terminal
+
+
+                              ↵  resume last session
+                              n  new session
+                            ▸ /  find a session
+
+                     ↑↓ · jk choose · ⏎ open · q / esc quit
+
+
+
+
+
+
+
+
+=== empty state / adopt a home ===
+☎  Where should I look?
+
+No AI sessions found.
+
+Sessions live under a home directory. This one looks in
+/home/partyline
+A session started with a different HOME — after a migration,
+or under another account — is invisible from here.
+
+other homes on this machine holding sessions
+1  /home/old
+p  type a path  if it isn't listed
+q  not now
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+=== empty state / no homes ===
+☎  Where should I look?
+
+No AI sessions found.
+
+Sessions live under a home directory. This one looks in
+/home/partyline
+A session started with a different HOME — after a migration,
+or under another account — is invisible from here.
+
+p  type a path  if it isn't listed
+q  not now
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+
+
+=== recover / recorded remote ===
+☎  Recover session
+
+its working directory was removed:
+/work/gone
+
+the conversation survived — only the directory is gone.
+
+recorded remote: https://example.org/repo
+1  clone & resume  git clone the recorded remote
+d  point to new location…  you MOVED the dir — resume from its new path
+r  clone a remote…  paste a git URL to clone
+e  empty dir & resume  recreate the directory empty
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+
+=== recover / no remote ===
+☎  Recover session
+
+its working directory was removed:
+/work/gone
+
+the conversation survived — only the directory is gone.
+
+no remote was recorded for this session.
+d  point to new location…  you MOVED the dir — resume from its new path
+r  clone a remote…  paste a git URL to clone
+e  empty dir & resume  recreate the directory empty
+
+q / esc / enter cancel
+
+
+
+
+
+
+
+
+
+
+
+
+=== boot splash / total 0 ===
+
+
+
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                               ━━━───────────────
+
+
+
+
+
+
+
+
+
+
+
+
+=== boot splash / total 4 ===
+
+
+
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                               ━━━━──────────────
+
+
+
+
+
+
+
+
+
+
+
+
+=== boot splash / working ===
+
+
+
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                               ━━━━──────────────
+
+
+
+
+
+
+
+
+
+
+
+
+=== boot splash / completed ===
+
+
+
+
+
+
+
+
+
+
+                                  ☎  PARTYLINE
+
+                               ━━━━━━━━━━━━━━━━━━
+
+
+
+
+
+
+
+
+
+
+
+
+=== boot splash / before threshold ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

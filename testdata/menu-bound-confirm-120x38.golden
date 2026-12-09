@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Put  notes  in  🔒 FINANCE ?
+  This puts the folder /work/notes in the boundary.
+
+  IN THIS FOLDER
+    restart 2   notes                  same conversation, on acme/secure-small
+    close   4   opencode notes         acme/standard is not on FINANCE's model list
+
+  EVERYWHERE ELSE, SO THEY CAN NO LONGER READ THIS FOLDER
+    restart 1   billing api            same conversation
+    restart 3   work above             same conversation
+    leave   5   old codex              its conversation id is not known: left running, can read this folder until res…
+
+  Off in this folder from now on: memory, chat, phone, loops, jobs.
+  A session is not taken back out. To undo, remove the folder from the boundary (its screen, x).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏎ do it   l do it, restart the others later
+  esc back

@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  ╭─ New session ────────────────────────────────────────╮
+  │   Task      what the new session should do           │
+  │ ▌ Engine    ‹ claude ›                               │
+  │               ● claude                               │
+  │             ▸ ○ codex                                │
+  │               ○ gemini       cannot take a task      │
+  │               ○ antigravity  cannot take a task      │
+  │   Model     ‹ default ›                              │
+  │   Folder    /work/acme/web  ⎇ main   the highlighte… │
+  │   Worktree  [ ] start in a new worktree              │
+  │   [ Start ]  [ Save ]  [ Cancel ]                    │
+  ╰──────────────────────────────────────────────────────╯
+
+  d new task · claude · default model · /work/acme/web ⎇…
+  ────────────────────────────────────────────────────────
+  ↑↓ choose   ⏎ take it   esc back to the form
+  esc cancel
