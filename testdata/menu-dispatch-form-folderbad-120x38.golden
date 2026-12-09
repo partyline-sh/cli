@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                      1 working · 1 needs you
+
+  b web page: usage in your browser
+
+ ▌☎1   acme api                       /work/acme/api                       acme/secure-large   needs you
+
+ ▎ 2   acme web frontend              /work/acme/web                       acme/coder          ⠋ working 37s · Running
+
+  ☎3   notes          ╭─ New session ────────────────────────────────────────────────────────────╮
+                      │                                                                          │
+   4   a session whose│   Task      what the new session should do                               │
+                      │                                                                          │
+                      │   Engine    ‹ claude ›                                                   │
+                      │   Model     ‹ default ›                                                  │
+                      │ ▌ Folder    /work/nope/x▏                                                │
+                      │               no such folder: /work/nope/x                               │
+                      │   Worktree  [ ] start in a new worktree                                  │
+                      │                                                                          │
+                      │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+                      │                                                                          │
+                      ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+
+
+
+  ╭─ new session · claude · default model · /work/acme/web ⎇ main ───────────────────────────────────────────────────╮
+  │ ❯ a task for a new session                                                                                       │
+  ╰─ d new task ─────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏎ use it   tab complete   ← up a level   ↑↓ choose   esc keep the folder   type a path
+  esc cancel

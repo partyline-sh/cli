@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  ╭─ New session ────────────────────────────────────────╮
+  │   Task      what the new session should do           │
+  │   Engine    ‹ claude ›                               │
+  │   Model     ‹ default ›                              │
+  │   Folder    /work/notes   the highlighted session's  │
+  │ ▌ Worktree  [ ] new worktree   not a git repository  │
+  │   [ Start ]  [ Save ]  [ Cancel ]                    │
+  ╰──────────────────────────────────────────────────────╯
+
+
+  d new task · claude · default model · /work/notes
+  ────────────────────────────────────────────────────────
+  space switch it   ↑↓ tab fields
+  esc cancel

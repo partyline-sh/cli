@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  ╭─ New session ────────────────────────────────────────────────────────────╮
+  │   Task      what the new session should do                               │
+  │                                                                          │
+  │   Engine    ‹ claude ›                                                   │
+  │   Model     ‹ default ›                                                  │
+  │ ▌ Folder    /work/nope/x▏                                                │
+  │               no such folder: /work/nope/x                               │
+  │   Worktree  [ ] start in a new worktree                                  │
+  │                                                                          │
+  │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+
+  d new task · claude · default model · /work/acme/web ⎇ main
+  ────────────────────────────────────────────────────────────────────────────
+  ⏎ use it   tab complete   ← up a level   ↑↓ choose   esc keep the folder
+  esc cancel

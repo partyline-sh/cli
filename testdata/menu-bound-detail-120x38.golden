@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  🔒 FINANCE
+  ALLOWED     claude, opencode · acme/secure-*
+  STARTS ON   acme/secure-large
+
+  FOLDERS
+  ▌ /work/billing
+
+  SESSIONS HERE
+    1   billing api            acme/secure-large    ok
+
+  NEED A RESTART TO BE KEPT FROM THIS BOUNDARY
+    5   old codex              codex
+
+  OFF HERE    memory · chat · phone · loops · jobs · the dispute service · Slack
+  NOT COVERED sessions not started by Partyline · MCP tools · where a model is served from · engines with no read blo…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⇧R restart those   ↑↓ folder   n new session here   e edit   x remove folder   d remove boundary
+  esc back

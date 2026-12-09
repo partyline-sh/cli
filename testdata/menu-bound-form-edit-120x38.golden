@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+  ▌ Name      FINANCE█
+
+    Engines   which may start here
+      [x] claude
+      [ ] codex
+      [ ] gemini
+      [x] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+      [ ] prime-agent
+
+    Models    which those engines may use (the full id; * stands for any run of characters)
+      [ ] acme/secure-large            opencode
+      [ ] acme/secure-small            opencode
+      [ ] acme/standard                opencode
+      [x] acme/secure-*
+      +    type a model id or pattern, ⏎ adds it
+
+    Starts on acme/secure-large   space changes it
+    [ Save ]
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   space tick   ⏎ on Save saves
+  esc back
