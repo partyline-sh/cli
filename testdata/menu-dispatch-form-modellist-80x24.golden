@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  ╭─ New session ────────────────────────────────────────────────────────────╮
+  │   Task      what the new session should do                               │
+  │                                                                          │
+  │   Engine    ‹ claude ›                                                   │
+  │ ▌ Model     ‹ default ›                                                  │
+  │               ● default                                                  │
+  │               ○ opus-4-8                                                 │
+  │             ▸ ○ sonnet-5                                                 │
+  │               ○ claude-fable-5  used before                              │
+  │               ○ claude-opus-4-8  used before                             │
+  │               ○ acme/secure-large  used before                           │
+  │               … 8 more                                                   │
+  │   Folder    /work/acme/web  ⎇ main   the highlighted session's           │
+  │   Worktree  [ ] start in a new worktree                                  │
+  │                                                                          │
+  │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+
+  d new task · claude · default model · /work/acme/web ⎇ main
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ choose   ⏎ take it   esc back to the form
+  esc cancel
