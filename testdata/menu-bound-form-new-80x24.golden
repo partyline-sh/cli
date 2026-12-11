@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions  1    O    J    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  NEW BOUNDARY
+  ▌ Name      █   type a name
+
+    Engines   which may start here
+      [ ] claude
+      [ ] codex
+      [ ] gemini
+      [ ] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+      [ ] prime-agent
+
+    Models    which those engines may use (the full id; * stands for any run …
+      +    type a model id or pattern, ⏎ adds it
+
+    Starts on none: a session names its model   space changes it
+    [ Save ]   needs a name
+
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   space tick   ⏎ on Save saves
+  esc back

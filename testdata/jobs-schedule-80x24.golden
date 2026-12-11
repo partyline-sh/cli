@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J Jobs  1    L    U
+  ────────────────────────────────────────────────────────────────────────────
+  1 Jobs   2 Schedule   3 Runs
+  Times in each job's timezone · differs from Mac (UTC)
+  Schedule · Nov 28 – Dec 04
+  ✓ success · ✗ failed · missed · paused/skipped · * today
+  ──────────────────────────────────────────────────────────────────────
+  │JOB / ZONE  │*Sat 28│Sun 29 │Mon 30 │Tue 01 │Wed 02 │Thu 03 │Fri 04 │
+  │>briefing   │>▪     │▫      │▫      │▫      │▫      │▫      │▫      │
+  │MST         │09:00  │07:00  │07:00  │07:00  │07:00  │07:00  │07:00  │
+  ──────────────────────────────────────────────────────────────────────
+  │checks      │       │▫      │▫      │▫      │▫      │▫      │▫      │
+  │MST         │       │07:00  │07:00  │07:00  │07:00  │07:00  │07:00  │
+  ──────────────────────────────────────────────────────────────────────
+  │weekly      │missed │       │       │       │       │       │       │
+  │MST · paused│10:00  │       │       │       │       │       │       │
+  ──────────────────────────────────────────────────────────────────────
+  │events      │on     │       │       │       │       │       │       │
+  │MST         │sessio │       │       │       │       │       │       │
+  │            │n.idle │       │       │       │       │       │       │
+  ──────────────────────────────────────────────────────────────────────
+  [/] week   t today   arrows cells   tab slot   enter open
+  e edit   p pause   pgup/pgdown scroll   1/2/3 tabs
+  S O J L U switch screen   esc back
