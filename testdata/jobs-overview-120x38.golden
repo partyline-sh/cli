@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs  4    L Loops    U Usage    D Boundaries    W Web page ↗
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs      1 running   next: briefing Sun 07:00 JST (in 4h 0m)   watcher running
+  NEEDS YOU  4                                             │ briefing                                        ● running
+  ▲ checks     delivery uncertain                N resend  │ partyline · daily 07:00 · Asia/Tokyo
+  ▲ checks     Codex login changed during th… codex login  │ codex · sandboxed · network · → slack · memory on · 30m …
+  ▲ checks     definition changed since approv… a approve  │ Repository updates
+  ▲ checks     last run failed                     ⏎ open  │ 
+                                                           │ time used  ━━━━━━━━━━━━━━━━━━━━  15:00 of 30m
+  JOBS             when         next                       │ steps      ✓ worktree  ● engine  validate  memory  deliv…
+  ▌ ● briefing     daily 07:00  running 15m                │ latest     Activity 4 · 1s ago
+    ▲ checks       daily 07:00  in 4h                      │ 
+    ‖ weekly       daily 07:00  paused                     │ NEXT RUNS  Sun 07:00 · Mon 07:00 · Tue 07:00
+                                                           │ LAST OK    never run
+  TODAY                                                    │ APPROVAL   approved here · e4c814dd
+  15:00  weekly     missed                                 │ 
+  16:00  checks     failed · caught up 17:00               │ ⏎ live view   s stop
+  17:45  briefing   running                                │ 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open   r run   p pause   e edit   n new   s stop   a approve
+  A accept   N resend   x delete   pgup/pgdown scroll   1 2 3 tabs
+  S O J L U D W switch screen · W web page   esc close

@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries    W Web page ↗
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+  ▌ Name      FINANCE█
+
+    Folders   the repositories in it; a folder holding another boundary's folder is refused
+      /work/billing   x removes
+    +    type a folder, tab completes, ⏎ adds it
+
+    Engines   which may start here
+      [x] claude
+      [ ] codex
+      [ ] gemini
+      [x] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+      [ ] prime-agent
+
+    Models    which those engines may use (the full id; * stands for any run of characters)
+      [ ] acme/secure-large            opencode
+      [ ] acme/secure-small            opencode
+      [ ] acme/standard                opencode
+      [x] acme/secure-*
+      +    type a model id or pattern, ⏎ adds it
+
+    MCP       servers that may load in its sessions (each runs outside the engine's sandbox)
+      [x] partyline            always on
+
+    Starts on acme/secure-large   space changes it
+    [ Save ]
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   space tick   tab complete a folder   x remove a folder   ⏎ on Save saves
+  esc back

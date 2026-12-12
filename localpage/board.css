@@ -1,0 +1,61 @@
+/* The Loops board's own layout. Its parts (tiles, panels, the table, statuses, chips) are ui.css's. */
+.stats.board-stats { grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); }
+.content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 22px; align-items: start; }
+.side-column { display: grid; gap: 16px; min-width: 0; }
+.side-column .panel + .panel { margin-top: 0; }
+.table-tools { padding: 0 24px 18px; display: flex; justify-content: space-between; gap: 14px; }
+.board-table { table-layout: fixed; }
+.board-table th.repo, .board-table td.repo { width: 142px; }
+.board-table th.state, .board-table td.state { width: 200px; }
+.board-table th.n, .board-table td.n { width: 80px; }
+.board-table td { padding-top: 14px; padding-bottom: 14px; }
+.board-table .t { font-size: 12px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.board-table .sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.board-table td.n { color: #c6d0dc; font-size: 11px; }
+.board-table tr.needs td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.board-table tr.group th .count { margin-left: 8px; font-size: 10px; letter-spacing: 0; }
+.board-table tr.group.repo-group th { text-transform: none; letter-spacing: 0; }
+.phone-only { display: none; }
+
+/* Backlog: one list per repository, each row with its position. */
+.bl-repo { padding: 10px 16px 6px 20px; font-size: 10px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.bl-list { list-style: none; margin: 0; padding: 0; }
+.bl { padding: 10px 16px 10px 12px; border-top: 1px solid #252e38; display: grid; grid-template-columns: 16px 40px minmax(0, 1fr) auto; gap: 6px; align-items: center; font-size: 11px; }
+.bl .grip { color: var(--dim); letter-spacing: -2px; cursor: grab; user-select: none; }
+.bl .pos { font-family: var(--mono); color: var(--dim); font-size: 10px; }
+.bl .pos select { padding: 2px 3px; font-family: var(--mono); font-size: 10px; width: 38px; }
+.bl .sub { font-size: 10px; color: var(--dim); margin-top: 3px; overflow-wrap: anywhere; }
+.bl .end { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.bl.dragging { opacity: .5; }
+.bl.drop-before { box-shadow: inset 0 2px 0 var(--accent); }
+.bl.drop-after { box-shadow: inset 0 -2px 0 var(--accent); }
+.bl.movable:hover { background: #18202a; }
+
+/* Done: how they ended, the latest few, and the rest folded. */
+.done-sum { padding: 0 20px 14px; display: grid; gap: 8px; }
+.mix { display: flex; height: 5px; border-radius: 5px; overflow: hidden; background: #27303b; }
+.mix i { display: block; height: 100%; }
+.mix .ok { background: var(--green); } .mix .failed { background: var(--red); } .mix .stopped { background: var(--dim); }
+.legend { font-size: 10px; color: var(--muted); display: flex; gap: 12px; flex-wrap: wrap; }
+.dn { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding: 10px 20px; border-top: 1px solid #252e38; font-size: 11px; }
+.dn .meta { grid-column: 1 / -1; display: flex; gap: 8px; align-items: center; min-width: 0; flex-wrap: wrap; }
+.dn .age { font-family: var(--mono); font-size: 10px; color: var(--dim); }
+details.more > summary { cursor: pointer; font-size: 10px; color: var(--muted); padding: 13px 20px; border-top: 1px solid var(--line); }
+details.more > summary:hover { color: var(--text); }
+.more-note { font-size: 10px; color: var(--dim); padding: 10px 20px 14px; border-top: 1px solid #252e38; }
+
+@media (max-width: 1120px) { .content-grid { grid-template-columns: minmax(0, 1fr) 330px; } }
+@media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .stats.board-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .table-tools { padding: 0 16px 14px; }
+  .board-table { table-layout: auto; }
+  .board-table th.repo, .board-table td.repo, .board-table th.state, .board-table td.state { display: none; }
+  .board-table th.n, .board-table td.n { width: 56px; vertical-align: top; }
+  .board-table td { padding-top: 12px; padding-bottom: 12px; }
+  .board-table .t, .board-table .sub { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .phone-only { display: inline; }
+  .board-table .row-state { display: block; margin-top: 8px; }
+  .bl-repo { padding-left: 16px; }
+  .dn, .done-sum { padding-left: 16px; padding-right: 16px; }
+}

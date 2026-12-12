@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Partyline · Usage</title>
+<link rel="stylesheet" href="/static/ui.css">
+<link rel="stylesheet" href="/static/usage.css">
+</head>
+<body>
+<main class="shell">
+  <header class="page-header">
+    <div>
+      <div class="eyebrow">Partyline · Usage</div>
+      <h1>Usage<span class="title-dot">.</span></h1>
+      <p class="host-meta" id="range">Tokens read from the history on this machine</p>
+    </div>
+    <div class="header-tools"><div class="freshness"><span class="status-dot"></span><span>Loading</span></div></div>
+  </header>
+  <div class="nav-row"><nav class="tabs" aria-label="Pages"></nav></div>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <form id="filters" class="fields" aria-label="Filters">
+    <label class="field">Range
+      <select name="since">
+        <option value="1d">Today</option>
+        <option value="7d" selected>Last 7 days</option>
+        <option value="30d">Last 30 days</option>
+        <option value="90d">Last 90 days</option>
+        <option value="365d">Last 365 days</option>
+      </select>
+    </label>
+    <label class="field">Account <select name="account" data-by="account"><option value="">All</option></select></label>
+    <label class="field">Engine <select name="engine" data-by="engine"><option value="">All</option></select></label>
+    <label class="field">Model <select name="model" data-by="model"><option value="">All</option></select></label>
+    <label class="field">Project <select name="project" data-by="project"><option value="">All</option></select></label>
+    <label class="field">Kind <select name="kind" data-by="kind"><option value="">All</option></select></label>
+  </form>
+
+  <section aria-labelledby="totals-title">
+    <h2 id="totals-title" class="visually-hidden">Totals</h2>
+    <div id="totals" class="stats"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="days-title">
+    <div class="panel-header"><div><h2 id="days-title">Tokens per day, by class</h2><p>Each chart has its own scale; the table has the figures.</p></div></div>
+    <div class="panel-body">
+      <div id="days" class="charts"></div>
+      <details>
+        <summary>The same as a table</summary>
+        <div class="scroll"><table id="days-table" class="table"></table></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="share-title">
+    <div class="panel-header">
+      <div><h2 id="share-title">Share</h2><p>Who used the most, by model, project and kind.</p></div>
+      <label class="field inline">Of
+        <select id="measure">
+          <option value="input">input at the full rate</option>
+          <option value="cache_write">cache writes</option>
+          <option value="cache_read">cache reads</option>
+          <option value="output" selected>output</option>
+        </select>
+      </label>
+    </div>
+    <div class="shares">
+      <div><h3>By model</h3><div class="scroll"><table id="share-model" class="table"></table></div></div>
+      <div><h3>By project</h3><div class="scroll"><table id="share-project" class="table"></table></div></div>
+      <div><h3>By kind</h3><div class="scroll"><table id="share-kind" class="table"></table></div></div>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="sessions-title">
+    <div class="panel-header"><div><h2 id="sessions-title">Sessions</h2><p>Newest first. "Switch to it" brings an open session forward in Partyline.</p></div></div>
+    <div class="scroll"><table id="sessions" class="table"></table></div>
+  </section>
+
+  <section class="panel" aria-labelledby="engines-title">
+    <div class="panel-header compact"><div><h2 id="engines-title">Engines</h2></div></div>
+    <div class="panel-body">
+      <ul id="engines"></ul>
+      <p id="index" class="dim"></p>
+    </div>
+  </section>
+
+  <footer class="page-footer"><span><span class="mini-dot"></span>Served by ptln on this Mac only · 127.0.0.1 · nothing leaves it</span><span>ptln usage</span></footer>
+</main>
+<svg id="svg-seed" width="0" height="0" aria-hidden="true"></svg>
+<script src="/static/ui.js"></script>
+<script src="/static/page.js"></script>
+</body>
+</html>

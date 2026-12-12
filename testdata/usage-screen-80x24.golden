@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J    L 1    U Usage     D    W ↗
+  ────────────────────────────────────────────────────────────────────────────
+                      input  cache write   cache read       output
+  Today                   0            0            0            0
+  Last 7 days            2k           22           5k          366
+
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+  fresh = input + cache writes + output
+  PER DAY  fresh                         TOP PROJECTS                    fresh
+  Tue 03-03 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     /work/loop-tree                  1k
+  Mon 03-02 ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆     2k     /work/beta                       1k
+  Sun 03-01 ▆▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁    170     /work/alpha                     194
+  Sat 02-28 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0   TOP MODELS                      fresh
+  Fri 02-27 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/coder                       1k
+  Thu 02-26 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/coder-mini                 540
+  Wed 02-25 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/secure-large               269
+                                         TOP SESSIONS                    fresh
+  BY ENGINE                      fresh   ▸ loop a1b2c3                      1k
+    codex                           2k     beta · codex cdx-1               1k
+    claude                         359     alpha · claude sess-a           194
+  ↑↓ session   ⏎ does nothing: a loop is not a session
+  S O J L U D W switch screen · W web page   esc close

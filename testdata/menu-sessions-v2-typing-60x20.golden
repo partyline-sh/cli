@@ -1,0 +1,20 @@
+   S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+  OPEN TABS  tab commands          1 working · 1 needs you
+  ╭─ New session ────────────────────────────────────────╮
+  │ ▌ Task      add tests for the login handler▏         │
+  │   Engine    ‹ claude ›                               │
+  │   Model     ‹ default ›                              │
+  │   Folder    /work/acme/web  ⎇ main   the highlighte… │
+  │   Worktree  [ ] start in a new worktree              │
+  │   [ Start ]  [ Save ]  [ Cancel ]                    │
+  ╰──────────────────────────────────────────────────────╯
+       ▸ 1 subagent working
+   4  a session who…  codex
+  d new task · claude · default model · /work/acme/web ⎇…
+  ────────────────────────────────────────────────────────
+  type a task   ⏎ start a session on it   ctrl-u clear
+  esc cancel

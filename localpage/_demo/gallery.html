@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Partyline · Gallery (demo)</title>
+<!-- A fixture page for the gallery and the shared parts. Not embedded (its folder starts with _),
+     not in the nav: open it from disk. docs/web-ui.md describes what it shows. -->
+<link rel="stylesheet" href="../ui.css">
+</head>
+<body>
+<main class="shell">
+  <header class="page-header">
+    <div>
+      <div class="eyebrow">Partyline · Asks</div>
+      <h1>Gallery<span class="title-dot">.</span></h1>
+      <p class="host-meta" id="meta">Demo of the gallery with made-up items</p>
+    </div>
+    <div class="header-tools"><div class="freshness"><span class="status-dot"></span><span>Demo</span></div></div>
+  </header>
+  <div class="nav-row"><nav class="tabs" aria-label="Pages"></nav><div class="nav-tools"><button type="button" class="button primary" id="send">Send answers</button></div></div>
+  <p id="notice" class="notice" role="status" hidden></p>
+  <section class="panel" aria-labelledby="g-title">
+    <div class="panel-header"><div><h2 id="g-title">Mockups to look at</h2><p>← and → move between them; the address keeps the one shown.</p></div><span class="tag accent">needs you</span></div>
+    <div class="panel-body"><div id="gallery"></div></div>
+    <div class="panel-footer"><span>From an agent, as an example</span><span id="answered">0 answered</span></div>
+  </section>
+  <footer class="page-footer"><span><span class="mini-dot"></span>Served by ptln on this Mac only · 127.0.0.1</span><span>Fixture page</span></footer>
+</main>
+<script src="../ui.js"></script>
+<script src="../gallery.js"></script>
+<script src="items.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>

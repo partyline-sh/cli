@@ -1,0 +1,20 @@
+   S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+  ▌ Name      FINANCE█
+
+    Folders   the repositories in it; a folder holding an…
+      /work/billing   x removes
+    +    type a folder, tab completes, ⏎ adds it
+
+    Engines   which may start here
+      [x] claude
+      [ ] codex
+      [ ] gemini
+      [x] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+  ────────────────────────────────────────────────────────
+  ↑↓ move   space tick   tab complete a folder
+  esc back
