@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J    L    U    D Boundaries  2
+  ────────────────────────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+  ▌ Name      FINANCE█
+
+    Folders   the repositories in it; a folder holding another boundary's fol…
+      /work/billing   x removes
+    +    type a folder, tab completes, ⏎ adds it
+
+    Engines   which may start here
+      [x] claude
+      [ ] codex
+      [ ] gemini
+      [x] opencode
+      [ ] goose
+      [ ] antigravity
+      [ ] llm
+      [ ] prime-agent
+
+    Models    which those engines may use (the full id; * stands for any run …
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   space tick   tab complete a folder   x remove a folder
+  ⏎ on Save saves
+  esc back

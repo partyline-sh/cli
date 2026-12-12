@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops    U Usage    D Boundaries  2
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Restart for  🔒 FINANCE ?
+  Each is restarted on its conversation and the model it is on: those in FINANCE under its
+  rules as they are now, those elsewhere so they can no longer read its folders.
+
+  IN THE BOUNDARY
+    restart 1   billing api            same conversation, on acme/secure-large, under its rules as they are now
+
+  ELSEWHERE, SO THEY CAN NO LONGER READ ITS FOLDERS
+    leave   5   old codex              its conversation id is not known: left running, can read the folders until res…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  y restart them
+  esc back

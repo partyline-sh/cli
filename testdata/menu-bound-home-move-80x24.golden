@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J    L    U    D Boundaries  2
+  ────────────────────────────────────────────────────────────────────────────
+  Move a session into  🔒 FINANCE
+  Its folder joins FINANCE, with every session in it. They restart on the sam…
+
+  ▌ 2   notes            /work/notes        claude · acme/secure-small     ✓ …
+    3   work above       /work              codex · acme/standard          ✗ …
+    4   opencode notes   /work/notes/sub    opencode · acme/standard       ✗ …
+    5   old codex        /work/old          codex · acme/standard          ✗ …
+
+  ⏎ shows what restarts and what closes before anything changes.
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ choose
+  esc back

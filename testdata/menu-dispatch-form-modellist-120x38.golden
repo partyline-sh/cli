@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                      1 working · 1 needs you
+
+  ⇧W web page in your browser
+                      ╭─ New session ────────────────────────────────────────────────────────────╮
+ ▌☎1   acme api       │                                                                          │ds you
+                      │   Task      what the new session should do                               │
+ ▎ 2   acme web fronte│                                                                          │orking 37s · Running
+                      │   Engine    ‹ claude ›                                                   │
+  ☎3   notes          │ ▌ Model     ‹ default ›                                                  │
+                      │               ● default                                                  │
+   4   a session whose│               ○ opus-4-8                                                 │
+                      │             ▸ ○ sonnet-5                                                 │
+                      │               ○ claude-fable-5  used before                              │
+                      │               ○ claude-opus-4-8  used before                             │
+                      │               ○ acme/secure-large  used before                           │
+                      │               ○ acme/secure-small  used before                           │
+                      │               ○ acme/coder-mini  used before                             │
+                      │               … 6 more                                                   │
+                      │   Folder    /work/acme/web  ⎇ main   the highlighted session's           │
+                      │   Worktree  [ ] start in a new worktree                                  │
+                      │                                                                          │
+                      │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+                      │                                                                          │
+                      ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+  ╭─ new session · claude · default model · /work/acme/web ⎇ main ───────────────────────────────────────────────────╮
+  │ ❯ a task for a new session                                                                                       │
+  ╰─ d new task ─────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ choose   ⏎ take it   esc back to the form
+  esc cancel

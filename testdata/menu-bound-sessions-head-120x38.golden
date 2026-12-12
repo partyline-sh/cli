@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  OPEN TABS  tab commands                                                                                  1 needs you
+
+  ⇧W web page in your browser
+
+ ▎🔒 FINANCE  claude, opencode · acme/secure-*                                                    1 folder · 1 session
+
+ ▌ 1   billing api      /work/billing/api   acme/secure-large   🔒 FINANCE · needs you
+
+  no boundary  ──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+   2   notes            /work/notes         acme/secure-small
+
+   3   work above       /work               acme/standard       started above FINANCE · read-blocked
+
+   4   opencode notes   /work/notes/sub     acme/standard
+
+   5   old codex        /work/old           acme/standard       restart to block
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open boundary   n new session here   e edit   ⇧A new boundary
+  S O J L U D switch screen   / search   esc close

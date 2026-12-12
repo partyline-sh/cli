@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J Jobs  4    L    U    D
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs
+  1 running   next: briefing Sun 07:00 JST (in 4h 0m)   watcher running
+  NEEDS YOU  4
+  ▲ checks         delivery uncertain                                 N resend
+  ▲ checks         Codex login changed during the run              codex login
+  ▲ checks         definition changed since approval                 a approve
+  ▲ checks         last run failed                                      ⏎ open
+  
+  JOBS                   when            next
+  ▌ ● briefing           daily 07:00     running 15m
+    ▲ checks             daily 07:00     in 4h
+    ‖ weekly             daily 07:00     paused
+  
+  briefing                                                           ● running
+  partyline · daily 07:00 · Asia/Tokyo
+  codex · sandboxed · network · → slack · memory on · 30m limit
+  Repository updates
+  
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open   r run   p pause   e edit   n new   s stop   a approve
+  A accept   N resend   x delete   pgup/pgdown scroll   1 2 3 tabs
+  S O J L U D switch screen   esc close

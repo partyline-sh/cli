@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs     L Loops    U Usage    D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs      
+  JOBS / DELETE
+  ─────────────────────
+  
+  Review jobs.yaml diff. Enter confirms; Esc goes back.
+  Delete job: daily
+  --- a/.partyline/jobs.yaml
+  +++ b/.partyline/jobs.yaml
+  @@ -0,0 +1,10 @@
+  +coordination:
+  +    mode: local-only
+  +    tz: America/Vancouver
+  +jobs:
+  +    daily:
+  +        engine: codex
+  +        prompt: prompt.md
+  +        on:
+  +            schedule: 0 7 * * *
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  ↑↓ scroll · enter confirm · esc back
+  

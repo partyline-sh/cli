@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops    U Usage    D Boundaries  2
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Move a session into  🔒 FINANCE
+  Its folder joins FINANCE, with every session in it. They restart on the same conversation and model.
+
+  ▌ 2   notes            /work/notes        claude · acme/secure-small     ✓ can run there
+    3   work above       /work              codex · acme/standard          ✗ codex is not allowed
+    4   opencode notes   /work/notes/sub    opencode · acme/standard       ✗ acme/standard is not on the list
+    5   old codex        /work/old          codex · acme/standard          ✗ codex is not allowed
+
+  ⏎ shows what restarts and what closes before anything changes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ choose
+  esc back

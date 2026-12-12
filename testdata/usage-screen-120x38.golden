@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops 1    U Usage     D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+                      input  cache write   cache read       output
+  Today                   0            0            0            0
+  Last 7 days            2k           22           5k          366
+
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+  fresh = input + cache writes + output
+  PER DAY  fresh                                     TOP PROJECTS                                    fresh  cache read
+  Tue 03-03 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     /work/loop-tree                                  1k          4k
+  Mon 03-02 ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆     2k     /work/beta                                       1k         600
+  Sun 03-01 ▆▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁    170     /work/alpha                                     194         308
+  Sat 02-28 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  Fri 02-27 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0   TOP MODELS                                      fresh  cache read
+  Thu 02-26 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/coder                                       1k          3k
+  Wed 02-25 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/coder-mini                                 540         200
+  Tue 02-24 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/secure-large                               269          1k
+  Mon 02-23 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     acme/secure-small                                90         608
+  Sun 02-22 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  Sat 02-21 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0   TOP SESSIONS                                    fresh  cache read
+  Fri 02-20 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0   ▸ loop a1b2c3                                      1k          4k
+  Thu 02-19 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     beta · codex cdx-1                               1k         600
+  Wed 02-18 ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     alpha · claude sess-a                           194         308
+
+  LAST 8 WEEKS  fresh, seven days each               BY ENGINE                                       fresh  cache read
+  02-25–03-03  ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆     2k     codex                                            2k          3k
+  02-18–02-24  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0     claude                                          359          1k
+  02-11–02-17  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  02-04–02-10  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  01-28–02-03  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  01-21–01-27  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  01-14–01-20  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+  01-07–01-13  ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁      0
+
+  ↑↓ session   ⏎ does nothing: a loop is not a session
+  S O J L U D switch screen   esc close

@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U    D
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  ╭─ New session ────────────────────────────────────────╮
+  │   Task      what the new session should do           │
+  │   Engine    ‹ claude ›                               │
+  │ ▌ Model     acme/coder-xl▏                           │
+  │   Folder    /work/acme/web  ⎇ main   the highlighte… │
+  │   Worktree  [ ] start in a new worktree              │
+  │   [ Start ]  [ Save ]  [ Cancel ]                    │
+  ╰──────────────────────────────────────────────────────╯
+
+
+  d new task · claude · default model · /work/acme/web ⎇…
+  ────────────────────────────────────────────────────────
+  type a model id   ⏎ use it   esc back to the list
+  esc cancel

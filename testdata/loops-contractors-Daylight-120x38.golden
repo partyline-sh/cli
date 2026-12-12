@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops     U Usage    D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Board    Contractors 2 
+  RUNNING                                            builder · codex · loop abcdef · round 2                          
+  › ⠋ codex · Build exporter · 1m                                                                                     
+    loop abcdef                                      line                                                             
+  FINISHED                                           line                                                             
+    ✓ claude · Earlier review · 2d                   line                                                             
+    loop abcdef                                      line                                                             
+    ✗ codex · Decide findings · 1m                   line                                                             
+    loop abcdef                                      line                                                             
+    ✓ claude · Review exporter · 30m                 line                                                             
+    loop abcdef                                      line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     line                                                             
+                                                     tail one                                                         
+                                                     tail two                                                         
+                                                     tail three                                                       
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓/jk select   ⏎ full view   tab board
+  S O J L U D switch screen   esc close

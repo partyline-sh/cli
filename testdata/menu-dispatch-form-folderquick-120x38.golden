@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                      1 working · 1 needs you
+
+  ⇧W web page in your browser
+                      ╭─ New session ────────────────────────────────────────────────────────────╮
+ ▌☎1   acme api       │                                                                          │ds you
+                      │   Task      what the new session should do                               │
+ ▎ 2   acme web fronte│                                                                          │orking 37s · Running
+                      │   Engine    ‹ claude ›                                                   │
+  ☎3   notes          │   Model     ‹ default ›                                                  │
+                      │ ▌ Folder    ▏a folder: type a path, or choose below                      │
+   4   a session whose│             ▸ ● follow highlighted session  /work/acme/web  ⎇ main       │
+                      │               ○ /work/acme/api/  ⎇ feat/login  open session              │
+                      │               ○ /work/acme/web/  ⎇ main  open session                    │
+                      │               ○ /work/notes/  open session                               │
+                      │               ○ /work/a/folder/deep/enough/to/be/cut/short/here/  open … │
+                      │               ○ ~/dev/tools/  git  recent                                │
+                      │               ○ ~/dev/                                                   │
+                      │               ○ ~/Documents/                                             │
+                      │               ○ ~/notes archive/                                         │
+                      │   Worktree  [ ] start in a new worktree                                  │
+                      │                                                                          │
+                      │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+                      │                                                                          │
+                      ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+  ╭─ new session · claude · default model · /work/acme/web ⎇ main ───────────────────────────────────────────────────╮
+  │ ❯ a task for a new session                                                                                       │
+  ╰─ d new task ─────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏎ use it   tab complete   ← up a level   ↑↓ choose   esc keep the folder   type a path
+  esc cancel

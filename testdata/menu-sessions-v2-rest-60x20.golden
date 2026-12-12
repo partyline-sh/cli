@@ -1,0 +1,20 @@
+  ☎ partyline    S Sessions  1    O    J    L    U    D
+  ────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands          1 working · 1 needs you
+
+  ⇧W web page in your browser
+
+ ▌☎1  acme api        acme/secure…  needs you
+ ▎ 2  acme web fron…  acme/coder    ⠋ 37s · Running: go t…
+       ▸ 2 subagents · 1 builder working  → open · s
+  ☎3  notes           acme/coder-…
+       ▸ 1 subagent working
+   4  a session who…  codex
+  d new task · claude · default model · /work/acme/web ⎇…
+  ────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open   1-9 jump   r rename   ⇧P phone
+  S O J L U D switch screen   / search   esc close
