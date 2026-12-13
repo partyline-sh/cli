@@ -1,0 +1,62 @@
+/* The Boundaries page's own layout. Its parts (panels, tables, tags, pills, switches, steps, the
+   decision box, the banner, the choice list) are ui.css's. */
+.content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 22px; align-items: start; }
+.main-column, .side-column { display: grid; gap: 18px; min-width: 0; }
+.main-column .panel + .panel, .side-column .panel + .panel { margin-top: 0; }
+.mono { font-family: var(--mono); }
+.phone-only { display: none; }
+.sub { color: var(--dim); font-size: 10px; margin-top: 4px; overflow-wrap: anywhere; }
+.refused { color: var(--red) !important; }
+.status-line { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.status-line:empty { display: none; }
+
+/* The list. */
+.bt td { padding-top: 16px; padding-bottom: 16px; vertical-align: top; }
+.bt .name { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--text); }
+.bt .lock { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; background: #2a2330; color: #e7b6c8; flex: none; }
+.bt .lock i { position: relative; width: 10px; height: 7px; margin-top: 4px; border: 1.5px solid currentColor; border-radius: 1.5px; }
+.bt .lock i::before { content: ""; position: absolute; left: 1px; bottom: 100%; width: 5px; height: 4px; border: 1.5px solid currentColor; border-bottom: 0; border-radius: 3px 3px 0 0; }
+.bt .path { font-size: 11px; color: #c6d0dc; white-space: nowrap; }
+.bt td.mcp { max-width: 160px; }
+.st td.where, .st td.mdl { font-size: 11px; }
+ul.plain { list-style: none; margin: 0; padding: 0 20px 16px; display: grid; gap: 8px; font-size: 11px; color: var(--muted); }
+ul.plain li { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+
+/* The form. */
+.form { padding: 4px 24px 24px; display: grid; gap: 22px; }
+.form.side { padding: 0 20px 20px; gap: 14px; }
+.form .field { font-size: 10px; gap: 8px; }
+.form select { width: 100%; font-family: var(--mono); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.form-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.same { font-size: 10px; color: var(--dim); margin: 0; overflow-wrap: anywhere; }
+#f-plan h3 { margin: 12px 0 8px; color: var(--text); font-size: 11px; }
+#f-plan p { font-size: 11px; line-height: 1.5; margin: 10px 0 0; }
+
+/* One boundary. */
+.st td.act { text-align: right; white-space: nowrap; }
+.st td.act .button + .button { margin-left: 6px; }
+.folder-list { display: grid; gap: 6px; }
+.folder-list > div { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+button.link { background: none; border: 0; padding: 0; color: var(--accent); font-size: 11px; cursor: pointer; justify-self: start; }
+.add-folder { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 0 20px 16px; }
+.add-folder .text-input { width: 100%; }
+#d-folder-plan .decide, .side-column .decide { margin: 0 16px 16px; }
+.actions.pad { display: flex; padding: 0 20px 20px; }
+
+@media (max-width: 1120px) { .content-grid { grid-template-columns: minmax(0, 1fr) 320px; } }
+@media (max-width: 900px) { .content-grid { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .two { grid-template-columns: 1fr; }
+  .form { padding: 4px 16px 18px; }
+  .phone-only { display: block; }
+  .row-state { margin-top: 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .table th.folders, .table td.folders, .table th.allowed, .table td.allowed, .table th.mcp, .table td.mcp,
+  .table th.eng, .table td.eng, .table th.mdl, .table td.mdl, .table th.where, .table td.where,
+  .table th.stt, .table td.stt, .table th.rl, .table td.rl { display: none; }
+  .st td.act { vertical-align: top; }
+  .st td.act .button { display: flex; margin: 0 0 6px auto; }
+  .st td.act .button + .button { margin-left: auto; }
+  .header-tools { flex-wrap: wrap; }
+  .page-header { flex-direction: column; }
+}

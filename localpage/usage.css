@@ -1,0 +1,36 @@
+/* The usage page's own layout. Its parts (panels, tiles, tables, fields) are ui.css's. */
+:root { --input: var(--blue); --cache_write: var(--amber); --cache_read: var(--teal); --output: var(--violet); }
+#filters { margin: 0 0 20px; }
+#filters select { width: 170px; }
+.stat.input { border-top: 2px solid var(--input); } .stat.cache_write { border-top: 2px solid var(--cache_write); }
+.stat.cache_read { border-top: 2px solid var(--cache_read); } .stat.output { border-top: 2px solid var(--output); }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.charts > *, .shares > * { min-width: 0; }
+.chart { background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { fill: var(--muted); font-size: 10px; font-family: var(--font); }
+.chart line { stroke: var(--line); }
+rect.input { fill: var(--input); } rect.cache_write { fill: var(--cache_write); }
+rect.cache_read { fill: var(--cache_read); } rect.output { fill: var(--output); }
+rect.track { fill: var(--line); }
+details { margin-top: 14px; }
+summary { cursor: pointer; color: var(--muted); font-size: 12px; }
+details .table { margin-top: 10px; }
+.shares { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0; border-top: 1px solid var(--line-soft); }
+.shares > div { padding-top: 16px; border-right: 1px solid var(--line-soft); }
+.shares > div:last-child { border-right: 0; }
+.shares h3 { padding: 0 24px; }
+.table td.name { overflow-wrap: anywhere; min-width: 120px; }
+.table td.bar { width: 22%; min-width: 60px; }
+.table td.bar svg { display: block; width: 100%; height: 10px; }
+.table .where { color: var(--dim); font-size: 10px; margin-top: 3px; }
+#engines { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 12px; }
+#engines li { display: inline-flex; align-items: center; gap: 8px; }
+#index { font-size: 11px; margin: 0; }
+@media (max-width: 620px) {
+  #filters .field { flex: 1 1 45%; }
+  #filters select { width: 100%; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shares h3 { padding: 0 16px; }
+  .shares > div { border-right: 0; }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Partyline · Loops board</title>
+<link rel="stylesheet" href="/static/ui.css">
+<link rel="stylesheet" href="/static/board.css">
+</head>
+<body>
+<main class="shell">
+  <header class="page-header">
+    <div>
+      <div class="eyebrow">Partyline · Loops</div>
+      <h1>Loops board<span class="title-dot">.</span></h1>
+      <p class="host-meta" id="meta">Reading the board</p>
+    </div>
+    <div class="header-tools"><div class="freshness"><span class="status-dot"></span><span>Loading</span></div></div>
+  </header>
+  <div class="nav-row"><nav class="tabs" aria-label="Pages"></nav></div>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <section aria-label="Stages: press one to show only that stage" id="counts" class="stats"></section>
+
+  <div class="content-grid">
+    <section class="panel" id="active-panel" aria-labelledby="active-title">
+      <div class="panel-header">
+        <div><h2 id="active-title">Active</h2><p id="active-sub"></p></div>
+        <div class="segmented" id="group-by" role="group" aria-label="Group the table"></div>
+      </div>
+      <div class="table-tools"><div class="segmented" id="repo-filter" role="group" aria-label="Repository"></div></div>
+      <table class="table board-table">
+        <thead><tr><th scope="col">Loop</th><th scope="col" class="repo">Repository</th><th scope="col" class="state">State</th><th scope="col" class="n">Age</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div id="rows-empty" hidden></div>
+    </section>
+    <div class="side-column">
+      <section class="panel" id="backlog-panel" aria-labelledby="backlog-title" tabindex="-1">
+        <div class="panel-header compact"><div><h2 id="backlog-title">Backlog</h2><p>Drag to set the order within a repository. Starts top first.</p></div><span class="count" id="backlog-count"></span></div>
+        <div id="backlog"></div>
+      </section>
+      <section class="panel" id="done-panel" aria-labelledby="done-title" tabindex="-1">
+        <div class="panel-header compact"><div><h2 id="done-title">Done</h2><p id="done-sub"></p></div><span class="count" id="done-count"></span></div>
+        <div id="done"></div>
+      </section>
+    </div>
+  </div>
+
+  <footer class="page-footer"><span><span class="mini-dot"></span>Served by ptln on this Mac only · 127.0.0.1</span><span>Press a count to show only that stage</span></footer>
+</main>
+<script src="/static/ui.js"></script>
+<script src="/static/order.js"></script>
+<script src="/static/boardview.js"></script>
+<script src="/static/board.js"></script>
+</body>
+</html>
