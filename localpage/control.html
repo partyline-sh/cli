@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Partyline</title>
+<link rel="stylesheet" href="/static/ui.css">
+<link rel="stylesheet" href="/static/control.css">
+</head>
+<body>
+<main class="shell">
+  <div class="nav-row"><nav class="tabs" aria-label="Pages"></nav></div>
+  <header class="page-header">
+    <div>
+      <h1 id="title">Partyline</h1>
+      <p class="host-meta" id="context"></p>
+    </div>
+    <div class="header-tools control-tools">
+      <div class="freshness"><span class="status-dot"></span><span>Loading</span></div>
+      <button class="button" id="refresh" type="button">Refresh</button>
+    </div>
+  </header>
+  <p id="notice" class="notice" role="status" hidden></p>
+  <div id="content" aria-busy="true">
+    <p class="loading" role="status">Loading Partyline…</p>
+  </div>
+  <footer class="page-footer"><span>Served on this machine · 127.0.0.1</span></footer>
+</main>
+<svg id="control-svg-seed" width="0" height="0" aria-hidden="true"></svg>
+<script src="/static/ui.js" defer></script>
+<script src="/static/control.js" defer></script>
+<script src="/static/control-work.js" defer></script>
+<script src="/static/control-machines.js" defer></script>
+<script src="/static/control-settings.js" defer></script>
+<script src="/static/control-previews.js" defer></script>
+</body>
+</html>

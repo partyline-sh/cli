@@ -1,0 +1,176 @@
+"use strict";
+
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const vm = require("node:vm");
+const path = require("node:path");
+const control = require("./control.js");
+
+test("links stay on the local listener and missing timestamps stay unknown", () => {
+  assert.equal(control.localHref("/jobs?job=sample"), "/jobs?job=sample");
+  for (const value of ["//elsewhere", "/\\elsewhere", "https://elsewhere", "javascript:run", " /jobs", "/\n/jobs"]) {
+    assert.equal(control.localHref(value), "");
+  }
+  assert.equal(control.millis(""), null);
+  assert.equal(control.millis("0001-01-01T00:00:00Z"), null);
+  assert.equal(control.millis("2026-12-13T12:00:00Z"), Date.UTC(2026, 11, 13, 12));
+});
+
+class FixtureNode {
+  constructor(tag, attrs, children) {
+    this.tag = tag;
+    this.attrs = attrs || {};
+    this.items = [];
+    this.events = {};
+    this.value = this.attrs.value;
+    this.disabled = this.attrs.disabled || false;
+    this.append(...children);
+  }
+  get text() { return [this.attrs.text, ...this.items.map((item) => typeof item === "object" ? item.text : item)].join(" "); }
+  set textContent(text) { this.attrs.text = text; this.items = []; }
+  append(...items) { this.items.push(...items.filter((item) => item !== null && item !== undefined)); }
+  replaceChildren(...items) { this.items = []; this.append(...items); }
+  prepend(...items) { this.items.unshift(...items); }
+  get childElementCount() { return this.items.filter((item) => typeof item === "object").length; }
+  addEventListener(event, run) { this.events[event] = run; }
+  setAttribute(name, value) { this.attrs[name] = value; }
+  removeAttribute(name) { delete this.attrs[name]; }
+  contains() { return false; }
+  querySelector() { return null; }
+  querySelectorAll() { return []; }
+  find(predicate) {
+    return this.walk().find(predicate);
+  }
+  walk() {
+    return [this, ...this.items.flatMap((item) => item instanceof FixtureNode ? item.walk() : [])];
+  }
+}
+
+function fixture(route, query = "") {
+  const ids = Object.fromEntries(["content", "refresh", "context", "title"].map((id) => [id, new FixtureNode("div", {}, [])]));
+  const el = (tag, attrs, ...children) => new FixtureNode(tag, attrs, children);
+  const fresh = Object.assign(() => {}, { pause: () => {} });
+  const window = vm.createContext({
+    URL, URLSearchParams, setInterval: () => {},
+    location: { pathname: route, search: query },
+    document: {
+      getElementById: (id) => id === "control-svg-seed" ? { namespaceURI: "svg" } : ids[id],
+      addEventListener: () => {},
+      createElementNS: (_, tag) => el(tag, {}),
+      querySelector: () => null,
+    },
+    PL: {
+      el, freshness: () => fresh, nav: () => {}, notice: () => {}, ago: () => "4m",
+      empty: (title, body) => el("div", { text: title }, body),
+      tag: (text, tone) => el("span", { text, class: tone }),
+    },
+  });
+  for (const name of ["control", "control-work", "control-machines", "control-settings", "control-previews"]) {
+    vm.runInContext(fs.readFileSync(path.join(__dirname, name + ".js"), "utf8"), window);
+  }
+  return { window, C: window.Control, target: ids.content };
+}
+
+test("overview keeps blocked work ahead of running and finished work", () => {
+  const { C } = fixture("/overview");
+  const result = C.overview.render({
+    attention: [{ title: "Needs sign-in", reason: "Provider access denied", host: "Example host", href: "/jobs?job=mail" }],
+    running: [{ title: "Reviewing", host: "Mini", phase: "Review", started_at: "2026-12-13T12:00:00Z" }],
+    recent: [{ title: "Published", href: "//outside" }],
+  });
+  assert.deepEqual(Array.from(result.items, (node) => node.id), ["attention", "running", "recent"]);
+  assert.match(result.text, /Needs sign-in.*Provider access denied.*Example host.*Reviewing.*Mini.*4m.*Published/);
+  assert.deepEqual(result.walk().filter((node) => node.tag === "a").map((node) => node.attrs.href), ["/jobs?job=mail"]);
+});
+
+test("a newer refresh wins even when an older request resolves last", async () => {
+  const { window, C, target } = fixture("/overview");
+  const pending = [];
+  window.PL.get = () => new Promise((resolve) => pending.push(resolve));
+  const older = C.refresh();
+  const newer = C.refresh(false, true);
+  pending[1]({ running: [{ title: "Current response" }] });
+  await newer;
+  pending[0]({ running: [{ title: "Stale response" }] });
+  await older;
+  assert.match(target.text, /Current response/);
+  assert.doesNotMatch(target.text, /Stale response/);
+});
+
+test("machines retain offline workers and show unknown storage independently of zero", () => {
+  const { C } = fixture("/machines");
+  const view = C.machines.render({
+    role: "coordinator", name: "Example host", machines: [
+      { id: "mini", name: "Mini", state: "ready", online: false, active: 0 },
+      { id: "laptop", name: "Laptop", state: "ready", online: true, availableBytes: 0, active: 0 },
+    ], health: { disk: { free_bytes: 2048, removed: 0 }, browser: { state: "unavailable" } },
+  });
+  assert.match(view.text, /Example host.*Coordinator.*Mini.*Offline.*Unknown.*Laptop.*Online.*0 B/);
+  assert.match(view.text, /Local health.*Unavailable.*2 KiB/);
+});
+
+test("previews use labelled choices, trusted text and a sortable exact-value chart table", () => {
+  const { C } = fixture("/previews", "?session=session-a&preview=decision");
+  const view = C.previews.render({ previews: [
+    { id: "decision", session: "session-a", status: "pending", title: "Layout", options: ["A", "B"], body: "<em>Literal</em>" },
+    { id: "trend", session: "session-a", status: "reference", chart: {
+      title: "Minutes", type: "line", labels: ["Earlier", "Now"], series: [{ name: "Minutes", values: [0, 42] }],
+    } },
+    { id: "hidden", session: "session-b", status: "pending", title: "Other session" },
+  ] });
+  assert.match(view.text, /Layout.*<em>Literal<\/em>.*Choose a response.*Send response.*Preview history.*Show exact values/);
+  assert.doesNotMatch(view.text, /Other session/);
+  assert.equal(view.find((node) => node.tag === "details").open, true);
+  assert.equal(view.find((node) => node.tag === "em"), undefined);
+  assert.equal(view.walk().filter((node) => node.attrs.type === "radio").length, 2);
+  const sort = view.find((node) => node.tag === "button" && node.attrs.text === "Minutes");
+  sort.events.click();
+  assert.ok(view.find((node) => node.attrs["aria-sort"] === "ascending"));
+});
+
+test("settings submit the original revision and all edited fields together", async () => {
+  const { window, C } = fixture("/settings");
+  const posts = [];
+  window.PL.post = async (url, body) => {
+    posts.push([url, body]);
+    return { ok: true, text: "{}" };
+  };
+  window.PL.confirm = async () => false;
+  const result = C.settings.render({
+    revision: "rev",
+    sections: [
+      { title: "Loops", fields: [{ id: "builder", value: "original", label: "Builder", editable: true }] },
+      { title: "Show", fields: [{ id: "surface", value: "auto", label: "Surface", editable: true }] },
+    ],
+  });
+  const edits = result.walk().filter((node) => node.tag === "input");
+  edits[0].value = "new";
+  edits[0].events.input();
+  edits[1].value = "web";
+  edits[1].events.input();
+  await result.find((node) => node.tag === "form").events.submit({ preventDefault() {} });
+  assert.equal(posts.length, 1);
+  assert.equal(posts[0][0], "/api/settings/update");
+  assert.equal(JSON.stringify(posts[0][1]), '{"revision":"rev","changes":{"builder":"new","surface":"web"},"preview":true}');
+});
+
+test("jobs preserve delivery status separately from a successful execution", () => {
+  const { C } = fixture("/jobs", "?job=morning");
+  const view = C.jobs.render({ jobs: [{
+    id: "morning", name: "Morning report", status: "Succeeded", delivery: "failed", approval: "Approved",
+    worker: "Example host", runs: [{ id: "run-1", status: "Succeeded", delivery: "failed" }],
+  }] });
+  assert.equal(view.find((node) => node.tag === "details").open, true);
+  assert.match(view.text, /Morning report.*Succeeded.*Example host.*Approval.*Approved.*Delivery.*Failed.*run-1.*Succeeded.*Delivery.*Failed/);
+});
+
+test("mockup actions simulate feedback locally without running supplied markup", () => {
+  const { C } = fixture("/previews");
+  const view = C.previews.render({previews:[{id:"demo",status:"reference",title:"Review",variants:[
+    {label:"Compact",body:"Example",blocks:[{kind:"button",label:"Run example",value:"<b>Local result</b>"}]}
+  ]}]});
+  view.find(n => n.tag==="button" && n.text.includes("Run example")).events.click();
+  assert.match(view.text, /<b>Local result<\/b>/);
+  assert.equal(view.find(n => n.tag==="b"), undefined);
+});
