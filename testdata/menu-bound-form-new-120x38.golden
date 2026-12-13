@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries    W Web page ↗
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  NEW BOUNDARY
+
+    Folders   the repositories in it; a folder holding another boundary's folder is refused
+  ▌ Folder    █   type a folder, tab completes, ⏎ adds it
+    Name         type a name
+    Engines: any ▸
+    Models: any ▸
+
+    MCP       servers that may load in its sessions (each runs outside the engine's sandbox)
+      [x] partyline            always on
+
+    Starts on engine's own default   space changes it
+    [ Save ]   needs a name
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open picker   space change default/MCP   tab complete a folder   x remove a folder   ⏎ on Save saves
+  esc back
