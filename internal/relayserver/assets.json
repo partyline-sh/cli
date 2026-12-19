@@ -1,0 +1,39 @@
+{
+  "sources": {
+    "relay/src/app.ts": "959778cc288ac73589eb07a1a59a11281cb224a4e6d6ac7419a7cee88e48504f",
+    "relay/src/client-address.ts": "648868520d4bded7b5281de0f838899295b4a1839966fdbfd2ced33d8c05e3d4",
+    "relay/src/index.ts": "933990e4c8088c20201bd767e31474dce1b85cca90ee5921a5c57cc06ce37d02",
+    "relay/src/input-protocol.ts": "8658a55f23d675fc851b7c7efd72748159f2200be27721576951dbbbd11c7e63",
+    "relay/src/input.ts": "01b59bf1b72891b154a3aeeac882f443b710d6fe1b15f9915212869534fd7473",
+    "relay/src/mailbox-limit.ts": "90c3604a0330bb36b5abe981e0982fadb914ef9fc3b9dd69f0bbcfe84cbdce22",
+    "relay/src/mailbox-store.ts": "c1458f10db3cf0eaceaf4696bd1792a171b2f39d867314a187455d2447dc92ef",
+    "relay/src/mailbox.ts": "9166ba80d5ba1cd15fa4e3b331c12ff7a408ddf9837c38c8b280c2ddcaecf3aa",
+    "relay/src/noise.ts": "5287283bffd6c42c5587f7484677bd227ad257d85c88a8fb6ec979889aaf1bde",
+    "relay/src/pairing.ts": "4c9976f4119f7d64575efea60ffdb774f028728bce86b9e80eae0e9f2c2f881c",
+    "relay/src/screens.ts": "c2c9a31f23182ffc6bab3be64410f6b4f9ad8b08a711aefe1234f2eef533a6bb",
+    "relay/src/session.ts": "13765cb4cdc47978da6f9173f7c782e8c0b7be4a75e3ee90639e301d15a20c37",
+    "relay/public/icon-192.png": "b85f91629e0b73e603beab0b1385058e59302af93078361008fe282c14ff9a8f",
+    "relay/public/icon-512.png": "d6c3486dcc94f67116b9425ba8a75c1b94d39f709e75cac82bb1d9f95c2f799f",
+    "relay/public/index.html": "de745c8a05c2a4c2deda7fea37dc3ac1b135a6a70e800b41263968073e254f16",
+    "relay/public/layout.css": "7802dda31c47d153b60c97ce7592998cdb912b3a203d10e484d2bdef433edede",
+    "relay/public/manifest.webmanifest": "d99a37128e1edaf8cebf44774aec2fa058b5aee81c24c9a99ca02883afb6f340",
+    "relay/public/sw.js": "18b8cb7bdfd1d1d0f36396facfde8e586835e4f9f19d8084647318b9d545b575",
+    "relay/public/theme.css": "3e067451c37777a47968a8761c055c118eb420ca8f22a3e8a8590a1b9653b655",
+    "relay/package-lock.json": "2dba2bd698997de1f57950c171952c87ea736f750654563c16fe21dc7f8c5deb",
+    "relay/scripts/version-shell.mjs": "d5a5887032d4cdd30a8f4dd3d044e03507405b3244605ade54b213032ae485c6",
+    "scripts/selfhost-assets.mjs": "ccad508d073ef34e40e945e50ec9e2c0e2937fea7f754b5d8d3a48585f1fd953"
+  },
+  "assets": {
+    "internal/relayserver/public/app.css": "0c11cf0aaea4ee9a769bbc0860c56d3ecc2070cd5cd0642dec2b39ee2dc45dd4",
+    "internal/relayserver/public/app.js": "1d3387448897554151cb8b5d580e5af6c708f95e5177e70ad6932e66b3368500",
+    "internal/relayserver/public/icon-192.png": "b85f91629e0b73e603beab0b1385058e59302af93078361008fe282c14ff9a8f",
+    "internal/relayserver/public/icon-512.png": "d6c3486dcc94f67116b9425ba8a75c1b94d39f709e75cac82bb1d9f95c2f799f",
+    "internal/relayserver/public/index.html": "de745c8a05c2a4c2deda7fea37dc3ac1b135a6a70e800b41263968073e254f16",
+    "internal/relayserver/public/layout.css": "7802dda31c47d153b60c97ce7592998cdb912b3a203d10e484d2bdef433edede",
+    "internal/relayserver/public/manifest.webmanifest": "d99a37128e1edaf8cebf44774aec2fa058b5aee81c24c9a99ca02883afb6f340",
+    "internal/relayserver/public/pairing.js": "a7231424925a8be500ec6402eabaf3ea4423c03a97ed4a540d5efc6c5d3c9361",
+    "internal/relayserver/public/session.js": "c6afaa07a5571ae7789206c9e32667a7ba9b2a17567aabe10ef23dfe03f28e04",
+    "internal/relayserver/public/sw.js": "eb65fc17802252c769cd5bf7545d744ecf4fea4b2b67b4cb5aba00d577f86295",
+    "internal/relayserver/public/theme.css": "3e067451c37777a47968a8761c055c118eb420ca8f22a3e8a8590a1b9653b655"
+  }
+}

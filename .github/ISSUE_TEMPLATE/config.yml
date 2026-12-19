@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/partyline-sh/cli/blob/main/SECURITY.md
+    about: Report privately, by email. Please do not open a public issue for a vulnerability.
+  - name: Documentation
+    url: https://partyline.sh/docs
+    about: Installation, sessions, memory, chat, loops and phone access.
