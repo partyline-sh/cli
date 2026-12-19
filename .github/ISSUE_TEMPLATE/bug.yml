@@ -1,0 +1,43 @@
+name: Bug report
+description: Something behaves differently from how it is documented or how it obviously should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before anything else: if this is a **security** issue, do not file it here.
+        See [SECURITY.md](../SECURITY.md) — reporting a vulnerability in public is
+        how it gets exploited before it gets fixed.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, and what you saw instead of what you expected.
+      placeholder: |
+        I ran `ptln memory add gotcha "..."` and it reported the fact as recorded,
+        but no file appeared under `memory/` and `ptln memory ls` did not list it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`ptln version`, and the operating system."
+      placeholder: "0.128.17, macOS 15"
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        **Logs.** Read anything you paste first. A token or a `.env` pasted into a public
+        issue is disclosed the moment it lands.
