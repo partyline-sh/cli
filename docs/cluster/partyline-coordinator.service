@@ -1,0 +1,17 @@
+# Managed by Partyline cluster-service
+[Unit]
+Description=Partyline coordinator
+RequiresMountsFor=/mnt/data
+ConditionPathIsMountPoint=/mnt/data
+After=network.target
+
+[Service]
+ExecStart=/mnt/data/partyline/bin/cluster-service run coordinator /mnt/data /mnt/data/partyline cluster serve
+Restart=on-failure
+RestartSec=15
+UMask=0077
+KillMode=mixed
+TimeoutStopSec=90
+
+[Install]
+WantedBy=default.target

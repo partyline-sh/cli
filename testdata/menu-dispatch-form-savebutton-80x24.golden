@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                              1 working · 1 needs you
+  ╭─ New session ────────────────────────────────────────────────────────────╮
+  │   Task      add tests for the login handler                              │
+  │                                                                          │
+  │   Engine    ‹ claude ›                                                   │
+  │   Model     ‹ default ›                                                  │
+  │   Folder    /work/acme/web  ⎇ main   the highlighted session's           │
+  │   Worktree  [ ] start in a new worktree                                  │
+  │                                                                          │
+  │   [ Start session ]   ▸ Save settings ◂   [ Cancel ]                     │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+
+  d new task · claude · default model · /work/acme/web ⎇ main
+  ────────────────────────────────────────────────────────────────────────────
+  ←→ button   ⏎ press it   ↑↓ tab fields
+  esc cancel

@@ -1,0 +1,77 @@
+#!/bin/sh
+# Install a systemd user unit or run the same command in its isolated storage profile.
+set -eu
+die() { echo "$*" >&2; exit 1; }
+[ "$#" -ge 4 ] || die "Usage: cluster-service install|run coordinator|worker MOUNT ROOT [ptln arguments...]"
+action=$1 role=$2 volume=$3 root=$4
+shift 4
+case "$role" in coordinator) verb=serve; killmode=mixed;; worker) verb=worker; killmode=process;; *) die 'Choose coordinator or worker';; esac
+case "$action" in install|run) ;; *) die 'Choose install or run';; esac
+for path in "$volume" "$root"; do
+  case "$path" in /*) ;; *) die 'Use absolute paths';; esac
+  case "$path" in *[!a-zA-Z0-9_./-]*|*/../*|*/..|*/./*|*/.|*//*) die 'Use canonical paths without spaces';; esac
+done
+mountpoint -q "$volume" || die "Missing mount $volume"
+[ "$(stat -c %d "$volume")" != "$(stat -c %d /)" ] || die 'Select a data volume separate from the system disk'
+case "$root" in "${volume%/}"/*) ;; *) die "Storage must be on $volume";; esac
+umask 077
+[ -d "$root" ] || mkdir -m 700 "$root"
+[ "$(realpath "$root")" = "$root" ] && [ "$(stat -c '%u:%a' "$root")" = "$(id -u):700" ] || die 'Choose a private storage directory you own (mode 0700)'
+[ "$(stat -c %d "$root")" = "$(stat -c %d "$volume")" ] || die 'Storage is on another filesystem'
+profile=$root/$role
+for dir in "$profile" "$profile/tmp" "$profile/cache" "$profile/repos" "$profile/run"; do
+  if [ ! -d "$dir" ]; then mkdir "$dir"; fi
+  [ "$(realpath "$dir")" = "$dir" ] && [ "$(stat -c '%u:%a:%d' "$dir")" = "$(id -u):700:$(stat -c %d "$volume")" ] || die "Invalid profile $dir"
+done
+[ -x "$root/bin/ptln" ] || die "Install the ptln executable at $root/bin/ptln"
+if [ "$action" = install ]; then
+  [ -x "$root/bin/cluster-service" ] || die 'Copy this launcher beside ptln first'
+  unit=partyline-$role.service
+  units=$HOME/.config/systemd/user
+  mkdir -p "$units"
+  target=$units/$unit
+  temp=$(mktemp "$units/.partyline-XXXXXX")
+  cat > "$temp" <<UNIT
+# Managed by Partyline cluster-service
+[Unit]
+Description=Partyline $role
+RequiresMountsFor=$volume
+ConditionPathIsMountPoint=$volume
+After=network.target
+
+[Service]
+ExecStart=$root/bin/cluster-service run $role $volume $root cluster $verb
+Restart=on-failure
+RestartSec=15
+UMask=0077
+KillMode=$killmode
+TimeoutStopSec=90
+
+[Install]
+WantedBy=default.target
+UNIT
+  if [ -e "$target" ]; then
+    if cmp -s "$target" "$temp"; then
+      unlink "$temp"
+    elif grep -Fxq "# Managed by Partyline cluster-service" "$target" && grep -Fxq "ExecStart=$root/bin/cluster-service run $role $volume $root cluster $verb" "$target" && ! systemctl --user is-active -q "$unit"; then
+      mv "$temp" "$target"
+    else
+      unlink "$temp"
+      die "Unit already exists with different settings. Drain and stop it before updating. Moving a profile requires a separate data migration."
+    fi
+  else
+    ln "$temp" "$target"
+    unlink "$temp"
+  fi
+  systemctl --user daemon-reload
+  systemd-analyze --user verify "$target"
+  echo "Installed $unit. Initialize the profile before enabling it."
+  exit 0
+fi
+[ "$#" -gt 0 ] || die 'Specify a ptln command'
+cd "$profile/repos"
+# Do not inherit provider keys, desktop tmux identity or unrelated engine homes.
+exec env -i DO_NOT_TRACK=1 HOME="$profile" USER="$(id -un)" LOGNAME="$(id -un)" LANG=C.UTF-8 \
+ PATH="$root/bin:$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin" \
+ PARTYLINE_SERVICE_ROOT="$profile" TMPDIR="$profile/tmp" TMUX_TMPDIR="$profile/run" \
+ XDG_CACHE_HOME="$profile/cache" "$root/bin/ptln" "$@"
