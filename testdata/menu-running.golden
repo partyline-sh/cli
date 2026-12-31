@@ -1,0 +1,9 @@
+     ╭─┤ running · ABC POS ├──────────────────────────────────────╮
+     │ ▸ 4101   node server.js  :3000  <age>  120 MB                │
+     │   4102   npm run dev · folder  :5173  <age>  80 MB           │
+     │   ⧉      db postgres:16  :5432  <age>                        │
+     │   Stop all 2 (1 matched by folder or compose not included) │
+     │   Left running from closed sessions →                      │
+     │                                                            │
+     │ ↑↓ move · ⏎ stop, then y · esc back                        │
+     ╰────────────────────────────────────────────────────────────╯

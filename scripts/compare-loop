@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+d=$(mktemp -d)
+trap 'python3 -c "import shutil,sys; shutil.rmtree(sys.argv[1])" "$d"' EXIT
+mkdir "$d/base"
+git archive "${1:-a1cc7064}" | tar -x -C "$d/base"
+cp loop_comparison_test.go "$d/base/"
+(cd "$d/base" && go test -c -o "$d/old" .)
+go test -c -o "$d/new" .
+export PTLN_COMPARE_FIXTURE=yes
+for ((i=0;i<${2:-5};i++)); do
+  if ((i%2==0)); then order='old new'; else order='new old'; fi
+  for build in $order; do
+    "$d/$build" -test.run '^TestLoopComparison$' -test.v | awk -v label="$build" '/^MEASURE/{print label,$0} /FAIL/{print > "/dev/stderr"}'
+  done
+done

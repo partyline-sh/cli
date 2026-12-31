@@ -1,0 +1,15 @@
+                                                                                                                        
+  ● stopped                                                                   billing-api · loop f1f1f1 · round 3 of 6  
+                                                                                                                        
+  This loop stopped: CSV export.                                                                                        
+                                                                                                                        
+  WHAT HAPPENED                                                                                                         
+  It stalled: building: no builder process and no events or output for 20 minutes. Partyline restarted it once and it   
+  stalled again.                                                                                                        
+                                                                                                                        
+  WHY IT NEEDS YOU                                                                                                      
+  Nothing more runs on it. The checkout and the review evidence are kept for you to look at; a fresh approved step      
+  starts the work again.                                                                                                
+                                                                                                                        
+  v details   esc back   d on the Loops tab deletes it                                                                  
+                                                                                                                        

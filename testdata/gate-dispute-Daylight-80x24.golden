@@ -1,0 +1,21 @@
+                                                                                
+  ● needs you · 1 of 1 waiting        billing-api · loop d1d1d1 · round 2 of 6  
+                                                                                
+  A reviewer and the builder disagree. You decide.                              
+  WHAT HAPPENED                                                                 
+  Codex found: The error from w.Write is dropped, so a full disk produces a     
+  truncated file that looks complete.                                           
+  The builder says: The caller checks the file size after export, so a short    
+  file is reported there.                                                       
+  WHY IT NEEDS YOU                                                              
+  It is marked blocking, so the loop can't pass while it is open. If you do     
+  nothing, the loop waits here.                                                 
+  WHAT TO DO                                                                    
+  d  Accept the risk and carry on  · the builder suggests this                  
+     It is not raised again; the builder finishes the work and reports (4       
+     rounds left).                                                              
+  f  Make the builder fix it                                                    
+     One more round to fix it: return the error from Write (4 rounds left).     
+                                                                                
+  v the finding and code   esc decide later   s stop                            
+                                                                                

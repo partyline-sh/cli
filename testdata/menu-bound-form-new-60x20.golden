@@ -1,0 +1,20 @@
+   S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────
+  NEW BOUNDARY
+
+    Folders   the repositories in it; a folder holding an…
+  ▌ Folder    █   type a folder, tab completes, ⏎ adds it
+    Name         type a name
+    Engines: any ▸
+    Models: any ▸
+
+    MCP       servers that may load in its sessions (each…
+      [x] partyline            always on
+
+    Starts on engine's own default   space changes it
+    [ Save ]   needs a name
+
+
+  ────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open picker   space change default/MCP
+  esc back

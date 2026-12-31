@@ -1,0 +1,20 @@
+#!/bin/sh
+# Open the cluster profile's private console over an existing SSH host alias.
+# The printed URL is a one-time sign-in link. Never log this command's output.
+set -eu
+[ "$#" -ge 3 ] && [ "$#" -le 5 ] || { echo 'Usage: cluster-console HOST MOUNT ROOT [coordinator|worker] [PORT]' >&2; exit 1; }
+host=$1 volume=$2 root=$3 role=${4:-coordinator} port=${5:-57914}
+case "$host" in ''|-*|*[!A-Za-z0-9_.@-]*) echo 'Use a configured SSH host alias' >&2; exit 1;; esac
+case "$role" in coordinator|worker) ;; *) exit 1;; esac
+case "$port" in ''|*[!0-9]*) exit 1;; esac
+[ "$port" -gt 1023 ] && [ "$port" -le 65535 ] || exit 1
+for path in "$root" "$volume"; do
+  case "$path" in /*) ;; *) exit 1;; esac
+  case "$path" in *[!a-zA-Z0-9_./-]*|*/../*|*/..) exit 1;; esac
+done
+# A controlling terminal makes sshd hang up the foreground web process
+# on disconnect. Otherwise the next tunnel can exit after printing a link
+# to an orphaned server, leaving the browser without a forwarding socket.
+exec ssh -tt -e none -o ExitOnForwardFailure=yes -o ServerAliveInterval=30 -o ControlMaster=no -S none \
+ -L "127.0.0.1:$port:127.0.0.1:$port" "$host" \
+ "exec $root/bin/cluster-service run $role $volume $root web --print --port $port"

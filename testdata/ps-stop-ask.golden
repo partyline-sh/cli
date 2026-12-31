@@ -1,0 +1,4 @@
+This stops 2:
+  <pid1> sleep 60
+  <pid2> sleep 60
+Stop them? [y/N] Nothing stopped.

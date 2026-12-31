@@ -1,0 +1,23 @@
+                                                                                
+  ● needs you · 1 of 1 waiting            billing-api · batch b5b5b5 · 3 steps  
+                                                                                
+  Ready to build: 3 steps for billing-api.                                      
+  WHAT HAPPENED                                                                 
+  The reviewers read the briefs twice: the first read found nothing blocking;   
+  the second read found nothing blocking.                                       
+  Every blocking problem found was fixed.                                       
+  WHY IT NEEDS YOU                                                              
+  Nothing runs until you approve. If you do nothing, the batch waits here.      
+  WHAT RUNS                                                                     
+  where      billing-api · tab 12 claude                                        
+  steps      1. Parse the export flags: Parse the export flags.                 
+             2. Write rows as CSV: Write rows as CSV.                           
+             3. Document the export: Document the export.                       
+  brief      revision 2; no section changed                                     
+  checks      $ go test ./...                                                   
+              $ make lint                                                       
+  reviewers  claude,codex                                                       
+  WHAT TO DO                                                                    
+                                                                                
+  v read the briefs   esc decide later   s stop   pgup/pgdn more                
+                                                                                

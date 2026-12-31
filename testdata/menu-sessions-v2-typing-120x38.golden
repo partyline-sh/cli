@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions  1    O All sessions    J Jobs    L Loops    U Usage    D Boundaries    W Web page ↗
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+
+  OPEN TABS  tab commands                                                                      1 working · 1 needs you
+
+  ⇧W web page in your browser
+
+ ▌☎1   acme api                 /work/acme/api            acme/secure-large   needs you
+
+ ▎ 2   acme web frontend        /work/acme/web            acme/coder          ⠋ working 37s · Running: go test ./inte…
+       ▾ 2 subagents · 1 builder working  ← close · s
+           subagent  Audit the token flow  working
+           subagent  F╭─ New session ────────────────────────────────────────────────────────────╮
+           builder   a│                                                                          │
+                      │ ▌ Task      add tests for the login handler▏                             │
+  ☎3   notes          │                                                                          │
+       ▸ 1 subagent wo│   Engine    ‹ claude ›                                                   │
+                      │   Model     ‹ default ›                                                  │
+   4   a session whose│   Folder    /work/acme/web  ⎇ main   the highlighted session's           │
+                      │   Worktree  [ ] start in a new worktree                                  │
+                      │                                                                          │
+                      │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+                      │                                                                          │
+                      ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+
+
+
+  ╭─ new session · claude · default model · /work/acme/web ⎇ main ───────────────────────────────────────────────────╮
+  │ ❯ add tests for the login handler                                                                                │
+  ╰─ d new task ─────────────────────────────────────────────────────────────────────────────────────────────────────╯
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  type a task   ⏎ start a session on it   ctrl-u clear   ↑↓ tab fields
+  esc cancel
