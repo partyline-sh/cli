@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Partyline · Boundaries</title>
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+<link rel="stylesheet" href="/static/ui.css">
+<link rel="stylesheet" href="/static/boundaries.css">
+</head>
+<body>
+<main class="shell">
+  <div class="nav-row"><nav class="tabs" aria-label="Pages"></nav><div class="nav-tools" id="nav-tools"></div></div>
+  <header class="page-header">
+    <div>
+      <div class="eyebrow" id="eyebrow">Partyline · Data boundaries</div>
+      <h1><span id="title">Boundaries</span><span class="title-dot">.</span></h1>
+      <p class="host-meta" id="meta">Reading the boundaries</p>
+    </div>
+    <div class="header-tools" id="header-tools"><span class="local-badge">⌂ on this Mac only</span></div>
+  </header>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+  <div id="banner" hidden></div>
+
+  <!-- The list: every boundary, then the sessions in none. -->
+  <div id="view-list" class="content-grid" hidden>
+    <div class="main-column">
+      <section class="panel" aria-labelledby="list-title">
+        <div class="panel-header"><div><h2 id="list-title">Boundaries</h2><p>Only the engines, models and MCP servers listed may start in a boundary's folders.</p></div><span id="list-tag"></span></div>
+        <table class="table bt">
+          <thead><tr><th scope="col">Name</th><th scope="col" class="folders">Folders</th><th scope="col" class="allowed">Allowed</th><th scope="col" class="mcp">MCP servers</th><th scope="col" class="n">Sessions</th><th scope="col">Status</th></tr></thead>
+          <tbody id="list-rows"></tbody>
+        </table>
+        <div id="list-empty" hidden></div>
+        <div class="panel-footer"><span>ok: every session runs under the current rules · needs restart: a session started under other rules, or one elsewhere can still read it · blocked: nothing can start in it</span><span class="mono">ptln boundary ls</span></div>
+      </section>
+      <section class="panel" aria-labelledby="outside-title">
+        <div class="panel-header compact"><div><h2 id="outside-title">Not in a boundary</h2><p>Running sessions in no boundary. Move one in from a boundary's page.</p></div><span class="count" id="outside-count"></span></div>
+        <table class="table st">
+          <thead><tr><th scope="col" class="n">Tab</th><th scope="col">Session</th><th scope="col" class="eng">Engine</th><th scope="col" class="mdl">Model</th><th scope="col" class="where">Folder</th><th scope="col">Note</th></tr></thead>
+          <tbody id="outside-rows"></tbody>
+        </table>
+        <div id="outside-empty" hidden></div>
+      </section>
+    </div>
+    <div class="side-column">
+      <section class="panel"><div class="panel-header compact"><h2>Off inside every boundary</h2></div><ul class="plain" id="off-list"></ul></section>
+      <section class="panel"><div class="panel-header compact"><h2>Not covered</h2></div><ul class="plain" id="limits-list"></ul></section>
+    </div>
+  </div>
+
+  <!-- The form: a new boundary, or a boundary's rules. -->
+  <div id="view-form" class="content-grid" hidden>
+    <section class="panel" aria-labelledby="form-title">
+      <div class="panel-header"><div><h2 id="form-title">Rules</h2><p>Who may start in these folders, on which models, with which MCP servers.</p></div></div>
+      <div class="form">
+        <div class="field" id="f-folders-field">Folder
+          <div class="pills wrap" id="f-folders"></div>
+          <div><input class="text-input mono" id="f-folder" placeholder="~/work/…" aria-label="Pick a folder"></div>
+          <span class="help">Tab completes, ⏎ selects. Folders inside your home folder only.</span>
+        </div>
+        <label class="field">Name<input class="text-input" id="f-name" maxlength="40" autocomplete="off"></label>
+        <div id="f-blocked" hidden></div>
+        <section class="collapse">
+          <div class="collapse-heading"><strong>Limits</strong><span id="f-summary"></span><button class="button small" type="button" id="f-limits-edit" aria-expanded="false" aria-controls="f-limits">Edit</button></div>
+          <div class="control-stack" id="f-limits" hidden>
+            <fieldset><legend>Engines</legend><div id="f-engines-any"></div><div class="check-list" id="f-engines"></div></fieldset>
+            <fieldset><legend>Models</legend><div id="f-models-any"></div>
+              <div class="control-stack" id="f-model-picker" hidden>
+                <div id="f-listed" class="control-stack"></div>
+                <div class="pills" id="f-models"></div>
+                <label class="field">Add a model id<input class="text-input mono" id="f-pattern" aria-describedby="f-model-error" autocomplete="off"></label>
+                <div id="f-prefix"></div><span class="help" id="f-model-error" role="status"></span>
+                <button class="button small" id="f-model-add" type="button" disabled>Add model</button>
+              </div>
+            </fieldset>
+            <label class="field">Default model<select id="f-default"></select><span class="help">Used when a session names no model. opencode takes its model from opencode.json instead.</span></label>
+            <label class="field">MCP servers<select id="f-mcp-mode"><option value="none">None besides Partyline</option><option value="list">Only these</option><option value="any">Not limited</option></select></label>
+            <p class="help" id="f-mcp-warning"></p><div class="switch-list" id="f-mcp" hidden></div>
+            <button class="button small" id="f-mcp-all" type="button">Allow all</button>
+          </div>
+        </section>
+        <div class="form-actions"><button class="button primary" type="button" id="f-save">Create boundary</button><button class="button ghost" type="button" id="f-cancel">Cancel</button></div>
+        <p class="same mono" id="f-same"></p>
+      </div>
+    </section>
+    <div class="side-column">
+      <section class="panel" id="f-plan-panel"><div class="panel-header compact"><div><h2 id="f-plan-title">What Create will do</h2><p>Worked out from the sessions running now.</p></div></div><div class="panel-body" id="f-plan"></div></section>
+    </div>
+  </div>
+
+  <!-- One boundary. -->
+  <div id="view-detail" class="content-grid" hidden>
+    <div class="main-column">
+      <section class="panel" aria-labelledby="d-sessions-title">
+        <div class="panel-header"><div><h2 id="d-sessions-title">Sessions</h2><p>A session is in a boundary because its folder is.</p><p class="status-line" id="d-status"></p></div><button class="button small" type="button" id="d-restart" hidden>Restart to apply</button></div>
+        <table class="table st">
+          <thead><tr><th scope="col" class="n">Tab</th><th scope="col">Session</th><th scope="col" class="eng">Engine</th><th scope="col" class="mdl">Model</th><th scope="col" class="stt">State</th><th scope="col" class="rl">Rules</th><th scope="col" class="act"><span class="visually-hidden">Actions</span></th></tr></thead>
+          <tbody id="d-rows"></tbody>
+        </table>
+        <div id="d-empty" hidden></div>
+        <div id="d-restart-plan"></div>
+      </section>
+      <section class="panel" aria-labelledby="d-move-title">
+        <div class="panel-header"><div><h2 id="d-move-title">Move a session in</h2><p id="d-move-sub"></p></div></div>
+        <div class="choices" id="d-cands" role="radiogroup" aria-labelledby="d-move-title"></div>
+        <div id="d-move-plan"></div>
+      </section>
+    </div>
+    <div class="side-column">
+      <section class="panel" aria-labelledby="d-start-title"><div class="panel-header compact"><h2 id="d-start-title">Start a session here</h2></div>
+        <div class="form side">
+          <label class="field">Folder<select id="s-folder"></select></label>
+          <div class="field">Engine<div class="segmented" id="s-engine" role="group" aria-label="Engine"></div></div>
+          <label class="field">Model<select id="s-model"></select><span class="help" id="s-help"></span></label>
+          <div class="form-actions"><button class="button primary" type="button" id="s-go">Start session</button></div>
+        </div></section>
+      <section class="panel" aria-labelledby="d-rules-title"><div class="panel-header compact"><h2 id="d-rules-title">Rules</h2><a class="button small ghost" id="d-edit">Edit</a></div><div id="d-rules"></div>
+        <div class="add-folder" id="d-add" hidden><div><input class="text-input mono" id="d-folder" placeholder="~/work/…" aria-label="Folder to add"></div><button class="button small" type="button" id="d-folder-go">Show what it does</button></div>
+        <div id="d-folder-plan"></div></section>
+      <section class="panel" id="d-elsewhere-panel" hidden><div class="panel-header compact"><div><h2>Outside, not yet kept out</h2><p>Started before these folders joined; they can still read them until restarted.</p></div></div><ul class="plain" id="d-elsewhere"></ul></section>
+      <section class="panel danger" aria-labelledby="d-remove-title"><div class="panel-header compact"><h2 id="d-remove-title">Remove</h2></div><p id="d-remove-text"></p><div class="actions pad"><button class="button small danger" type="button" id="d-remove">Remove…</button></div></section>
+    </div>
+  </div>
+
+  <footer class="page-footer"><span><span class="mini-dot"></span>Served on this machine · 127.0.0.1 · folder paths and session titles never leave it</span><span>Changes here run the same checks as <span class="mono">ptln boundary</span></span></footer>
+</main>
+<script src="/static/ui.js"></script>
+<script src="/static/boundariesview.js"></script>
+<script src="/static/boundaries.js"></script>
+<script src="/static/boundaryform.js"></script>
+<script src="/static/boundarydetail.js"></script>
+</body>
+</html>

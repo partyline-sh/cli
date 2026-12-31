@@ -1,0 +1,24 @@
+  ☎ partyline    S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────────────────────────
+  LIMITS     week left         resets      5-hour left
+  Claude     ━━━━━━━━━━  19%   —           ━━━━━━━━━━  60%
+  Codex      ━━━━━━━━━━  47%   —           no 5-hour limit
+  ╭─ New session in  🔒 FINANCE ─────────────────────────────────────────────╮
+  │   Only what the boundary allows is offered.                              │
+  │   Task      what the new session should do                               │
+  │                                                                          │
+  │ ▌ Engine    ‹ claude ›                                                   │
+  │               ● claude                                                   │
+  │             ▸ ○ opencode                                                 │
+  │   Model     ‹ acme/secure-large ›                                        │
+  │   Folder    /work/billing  ⎇ main                                        │
+  │   Worktree  [ ] start in a new worktree                                  │
+  │                                                                          │
+  │   [ Start session ]   [ Save settings ]   [ Cancel ]                     │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+
+
+  d new task · claude · default model · /work/acme/web ⎇ main
+  ────────────────────────────────────────────────────────────────────────────
+  ↑↓ choose   ⏎ take it   esc back to the form
+  esc cancel
