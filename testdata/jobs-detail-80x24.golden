@@ -1,0 +1,24 @@
+  ☎ partyline    S    O    J Jobs  4    L    U    D    W ↗
+  ────────────────────────────────────────────────────────────────────────────
+   1 Jobs   2 Schedule  3 Runs      jobs › briefing
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ LAST RUN                                                                 │
+  │ succeeded · Sun 02:00 · 2m0s                                             │
+  │ Run ID: run-brief · trigger: schedule                                    │
+  │                                                                          │
+  │ Three items ready for review.                                            │
+  │                                                                          │
+  │  delivery: delivered   memory: updated                                   │
+  │                                                                          │
+  │ ITEM-42 Example finding                                                  │
+  │ Second finding                                                           │
+  │                                                                          │
+  │ b briefing · f feedback · N resend                                       │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+  
+  
+  
+  ────────────────────────────────────────────────────────────────────────────
+  r run now   p pause   e edit   b briefing   N resend   f feedback   m memory
+  ↑↓ history   enter run   PgUp/PgDn page
+  S O J L U D W switch screen · W web page   esc back

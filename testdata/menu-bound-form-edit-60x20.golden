@@ -1,0 +1,20 @@
+   S Sessions  1    O    J    L    U    D    W ↗
+  ────────────────────────────────────────────────────────
+  EDIT BOUNDARY  FINANCE
+
+    Folders   the repositories in it; a folder holding an…
+  ▌   /work/billing   x removes
+    Folder       type a folder, tab completes, ⏎ adds it
+    Name      FINANCE
+    Engines: claude, opencode ▸
+    Models: "acme/secure-*" ▸
+
+    MCP       servers that may load in its sessions (each…
+      [x] partyline            always on
+
+    Starts on acme/secure-large   space changes it
+    [ Save ]
+
+  ────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open picker   space change default/MCP
+  esc back
