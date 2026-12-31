@@ -1,0 +1,38 @@
+/* The neutral stylesheet every card starts from: system fonts, spacing, legible form controls and
+   tables, light and dark. Deliberately plain, so a card reads as a sketch and not a finished design. */
+:root { color-scheme: light dark; --fg: #1c1c1a; --bg: #ffffff; --line: #c9c9c4; --muted: #5f5f5a; --mark: #1f5fbf; --soft: #f1f1ee; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #ececea; --bg: #242422; --line: #4a4a44; --muted: #a3a39c; --mark: #7fb0ff; --soft: #2e2e2b; }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); color: var(--fg); font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { margin: 0; padding: 16px; }
+h1, h2, h3, h4 { margin: 1.1em 0 0.4em; line-height: 1.25; }
+h1 { font-size: 1.35em; } h2 { font-size: 1.15em; } h3, h4 { font-size: 1em; }
+body > :first-child { margin-top: 0; } body > :last-child { margin-bottom: 0; }
+p, ul, ol, table, fieldset, pre { margin: 0 0 0.9em; }
+small, .muted { color: var(--muted); }
+code, pre, kbd { font: 12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+pre { padding: 10px; background: var(--soft); border-radius: 4px; overflow: auto; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 1em 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; }
+fieldset { border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px 10px; }
+legend { padding: 0 4px; font-weight: 600; }
+label { display: block; margin: 0.35em 0; }
+input, select, textarea, button { font: inherit; color: inherit; }
+input[type=text], input[type=number], input[type=email], input[type=search], input[type=date], input:not([type]), select, textarea {
+  padding: 5px 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); max-width: 100%;
+}
+textarea { width: 100%; min-height: 4.5em; }
+button { padding: 5px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--soft); cursor: pointer; }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 1px; }
+svg { max-width: 100%; }
+[hidden] { display: none !important; }
+.card-badge { margin-left: 0.5em; padding: 0 6px; border: 1px solid var(--mark); border-radius: 999px; color: var(--mark); font-size: 0.82em; white-space: nowrap; }
+.card-badge.current { border-color: var(--line); color: var(--muted); }
+.card-write-in { display: block; margin: 0.3em 0 0.3em 1.6em; width: min(28em, 90%); }
+/* Wireframe helpers: boxes that look like boxes. */
+.box { border: 1px dashed var(--line); border-radius: 4px; padding: 10px; margin: 0 0 0.9em; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; } .row > * { flex: 1 1 0; min-width: 8em; }

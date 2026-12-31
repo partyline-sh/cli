@@ -1,0 +1,26 @@
+                                                                                                                        
+  ● needs you · 1 of 1 waiting                                                billing-api · loop a1a1a1 · round 0 of 6  
+                                                                                                                        
+  Approve this loop: CSV export.                                                                                        
+                                                                                                                        
+  WHAT HAPPENED                                                                                                         
+  The session asks to build this: Export tickets as CSV.                                                                
+                                                                                                                        
+  WHY IT NEEDS YOU                                                                                                      
+  Nothing runs until you approve. If you do nothing, the loop waits here.                                               
+                                                                                                                        
+  WHAT RUNS                                                                                                             
+  where      billing-api · tab 12 claude                                                                                
+  brief      first version                                                                                              
+  checks      $ go test ./...                                                                                           
+              $ make lint                                                                                               
+  reviewers  claude,codex                                                                                               
+                                                                                                                        
+  WHAT TO DO                                                                                                            
+  a  Approve                                                                                                            
+     Runs the checks now as a baseline; then the session builds, and partyline checks and reviews each round.           
+  r  Reject with a note                                                                                                 
+     You say what should change; the session revises the brief and it comes back to you.                                
+                                                                                                                        
+  v read the brief   esc decide later   s stop                                                                          
+                                                                                                                        

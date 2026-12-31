@@ -1,0 +1,32 @@
+                                                                                                                        
+  ● needs you · 1 of 1 waiting                                                    billing-api · batch b2b2b2 · 3 steps  
+                                                                                                                        
+  Ready to build: 3 steps for billing-api.                                                                              
+                                                                                                                        
+  WHAT HAPPENED                                                                                                         
+  The reviewers read the briefs twice: the first read found 3 blocking problem(s); the second read found 1 blocking     
+  problem(s).                                                                                                           
+  Still open after the last read: 1 (v shows them).                                                                     
+                                                                                                                        
+  WHY IT NEEDS YOU                                                                                                      
+  Nothing runs until you approve. If you do nothing, the batch waits here.                                              
+                                                                                                                        
+  WHAT RUNS                                                                                                             
+  where      billing-api · tab 12 claude                                                                                
+  steps      1. Parse the export flags: Parse the export flags.                                                         
+             2. Write rows as CSV: Write rows as CSV.                                                                   
+             3. Document the export: Document the export.                                                               
+  brief      revision 2; no section changed                                                                             
+  checks      $ go test ./...                                                                                           
+              $ make lint                                                                                               
+  reviewers  claude,codex                                                                                               
+                                                                                                                        
+  WHAT TO DO                                                                                                            
+  a  Approve the batch                                                                                                  
+     Starts step 1 now; the steps run one after another without stopping, each checked and reviewed. Disputed findings  
+     wait for you; a failed step stops the batch. Approving accepts the 1 open blocking problem(s).                     
+  r  Reject with a note                                                                                                 
+     You say what should change; the session revises the briefs and they come back to you.                              
+                                                                                                                        
+  v read the briefs   esc decide later   s stop                                                                         
+                                                                                                                        
