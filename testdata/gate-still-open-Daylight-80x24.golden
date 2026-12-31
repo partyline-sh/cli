@@ -1,0 +1,23 @@
+                                                                                
+  ● needs you · 1 of 1 waiting        billing-api · loop d4d4d4 · round 4 of 6  
+                                                                                
+  A blocking finding is still open after 3 reviews. You decide.                 
+  WHAT HAPPENED                                                                 
+  Still open after 3 reviews.                                                   
+  Codex found: The error from w.Write is dropped, so a full disk produces a     
+  truncated file that looks complete.                                           
+  Another reviewer was asked and agreed it blocks.                              
+  The builder says: the size check after export catches a short file.           
+  Blocking findings each review left, oldest first: 2 · checks · 1 · 1.         
+  WHY IT NEEDS YOU                                                              
+  It is marked blocking, so the loop can't pass while it is open. If you do     
+  nothing, the loop waits here.                                                 
+  WHAT TO DO                                                                    
+  d  Accept the risk and carry on  · the builder suggests this                  
+     It is not raised again; the builder finishes the work and reports (2       
+     rounds left).                                                              
+  f  Make the builder fix it                                                    
+     One more round to fix it: return the error from Write (2 rounds left).     
+                                                                                
+  v the finding and code   esc decide later   s stop                            
+                                                                                

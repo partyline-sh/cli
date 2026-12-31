@@ -1,0 +1,21 @@
+                                                                                
+  ● stopped                           billing-api · loop f2f2f2 · round 3 of 6  
+                                                                                
+  This batch stopped at step 2: CSV export.                                     
+                                                                                
+  WHAT HAPPENED                                                                 
+  It stalled: building: no builder process and no events or output for 20       
+  minutes. Partyline restarted it once and it stalled again.                    
+  The arbiter dismissed 1 disputed finding(s); x reverses the first:            
+  S1-F2-1 (confidence 0.91): The error from w.Write is dropped, so a full disk  
+  produces a truncated file that looks complete.                                
+    dispute: the size check catches it                                          
+    arbiter: the size check runs on every export                                
+                                                                                
+  WHY IT NEEDS YOU                                                              
+  Nothing more runs on it. The checkout and the review evidence are kept for    
+  you to look at; a fresh approved step starts the work again.                  
+                                                                                
+  v details   esc back   x reverse the arbiter's dismissal   d on the Loops     
+  tab deletes it                                                                
+                                                                                
