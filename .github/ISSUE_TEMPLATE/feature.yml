@@ -1,0 +1,30 @@
+name: Feature request
+description: Something partyline should do and does not.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: |
+        What are you trying to do, and where does partyline get in the way? Describe the
+        situation rather than the feature — the best version of a fix is often not the one
+        either of us thought of first.
+    validations:
+      required: true
+
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today instead
+      description: The workaround, however ugly. This is usually the most useful box on the form.
+    validations:
+      required: false
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you have in mind
+      description: Optional. A rough shape is fine.
+    validations:
+      required: false

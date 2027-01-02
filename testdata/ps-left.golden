@@ -1,0 +1,12 @@
+Left running: 2 processes for 1 session · 40 MB
+
+SESSION              PID  COMMAND                            PORT   UP    MEM
+api · closed 2h ago  301  python3 -m http.server 8000 · det  :8000  2h  20 MB
+                     302  redis-server *:6379 · det          :6379  2h  20 MB
+
+Started before tracking: 3 (nothing here stops unless you name it)
+
+PID  COMMAND              PORT   UP     MEM
+402  node watch.js               6h   20 MB
+403  next dev                    17d  20 MB
+401  redis-server *:6380  :6380  86d  20 MB

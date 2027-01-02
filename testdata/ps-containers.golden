@@ -1,0 +1,5 @@
+1 process and 1 container for 1 session · 20 MB
+
+SESSION  PID  COMMAND         PORT   UP     MEM
+docs     101  node server.js         59m  20 MB
+           ⧉  db postgres:16  :5432  59m
