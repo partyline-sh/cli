@@ -1,0 +1,22 @@
+                                                                                                                        
+  ● needs you · 1 of 1 waiting                                                billing-api · loop d2d2d2 · round 0 of 6  
+                                                                                                                        
+  A finding deferred during the batch needs your ruling.                                                                
+                                                                                                                        
+  WHAT HAPPENED                                                                                                         
+  Codex found: The error from w.Write is dropped, so a full disk produces a truncated file that looks complete.         
+  The builder says: the size check catches it.                                                                          
+  The arbiter leaned to fix but was not sure enough (confidence 0.62, under 0.80).                                      
+                                                                                                                        
+  WHY IT NEEDS YOU                                                                                                      
+  The batch's deferred findings are put to you one at a time, and nothing more is built for them until you rule. If     
+  you do nothing, they wait here.                                                                                       
+                                                                                                                        
+  WHAT TO DO                                                                                                            
+  d  Dismiss it                                                                                                         
+     Recorded; the next deferred finding (1 left) is put to you.                                                        
+  f  Mark it to fix  · the arbiter suggests this                                                                        
+     Recorded; the next deferred finding (1 left) is put to you. The fixes are built after your last ruling.            
+                                                                                                                        
+  v the finding and code   esc decide later   s stop                                                                    
+                                                                                                                        

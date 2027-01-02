@@ -1,0 +1,8 @@
+5 processes for 2 sessions · 100 MB
+
+SESSION  PID  COMMAND                      PORT   UP    MEM
+api      301  python3 -m http.server 8000  :8000  9m  20 MB
+         302  redis-server *:6379          :6379  9m  20 MB
+docs     101  node server.js --port 3000   :3000  9m  20 MB
+         102  node --test test/                   8m  20 MB
+         201  npm run dev · folder         :5173  5m  20 MB

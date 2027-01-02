@@ -1,0 +1,6 @@
+      ╭─┤ left running from closed sessions ├────────────────────╮
+      │ ▸ old docs · 4901   redis-server · det  :6379  <age>  8 MB │
+      │   Stop all 1                                             │
+      │                                                          │
+      │ ↑↓ move · ⏎ stop, then y · esc back                      │
+      ╰──────────────────────────────────────────────────────────╯

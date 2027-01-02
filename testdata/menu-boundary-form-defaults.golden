@@ -1,0 +1,38 @@
+  ☎ partyline    S Sessions    O All sessions    J Jobs    L Loops    U Usage    D Boundaries     W Web page ↗
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  NEW BOUNDARY
+
+    Folders   the repositories in it; a folder holding another boundary's folder is refused
+    Folder       /work/ledger joins on Save
+  ▌ Name      ledger█
+    Engines: any ▸
+    Models: any ▸
+
+    MCP       servers that may load in its sessions (each runs outside the engine's sandbox)
+      [x] partyline            always on
+
+    Starts on engine's own default   space changes it
+    [ Save ]   saving shows what adding /work/ledger restarts and closes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ↑↓ move   ⏎ open picker   space change default/MCP   tab complete a folder   x remove a folder   ⏎ on Save saves
+  esc back
